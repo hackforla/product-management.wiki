@@ -25,7 +25,7 @@ The steps for onboarding are as follows:
 <a name="assignment"></a>
 ## Project Assignment
 
-Once you have contributed to the Product Management repository and are ready to take on your own project, you will be assigned to a project. Sometimes you will be assigned to work together with other product managers and collaborate on a project. If there is a project you are interested in joining, be sure to shadow that project for at least a couple of weeks and understand the project before asking to be assigned.
+Once you have contributed to the Product Management repository and are ready to take on your own project, you will be assigned to a project. Sometimes you will be assigned to work together with other product managers and collaborate on a project. If there is a project you are interested in joining, be sure to shadow that project for at least a couple of weeks and understand the project before asking to be assigned. If you are assigned a new project, you will need to provision the project using this [guide](https://github.com/hackforla/governance/issues/37).
 
 <a name="tools"></a>
 ## Tools
