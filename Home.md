@@ -5,12 +5,6 @@ This guide is a working document and anyone may contribute to it. It should be u
 1. [In The Beginning](#beginning)
 1. [Project Assignment](#assignment)
 1. [Tools](#tools)
-   1. Google Drive
-   1. GitHub
-   1. Slack
-   1. 1Password
-   1. Figma
-   1. Miro
 1. [Good Meeting Practices](#meetings)
 1. [Working With Team Members](#members)
 1. [Recruiting New Members](#recruiting)
@@ -26,6 +20,12 @@ New Product Managers will join the Product Management team and work on the
 
 <a name="tools"></a>
 ## Tools
+1. Google Drive
+1. GitHub
+1. Slack
+1. 1Password
+1. Figma  
+1. Miro
 
 <a name="meetings"></a>
 ## Good Meeting Practices
