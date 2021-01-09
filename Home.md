@@ -21,11 +21,14 @@ The steps for onboarding are as follows:
 1. Get an invitation to the [Product Management repository](https://github.com/hackforla/product-management) on GitHub by following the instructions [here](https://github.com/hackforla/product-management).
 1. Join a project to shadow a product manager. You can find a list of all projects [here](https://www.hackforla.org/#projects). To shadow a project, join the Slack channel for that project and attend their weekly meetings.
 1. Attend the Product Manager community of practice meeting on alternate Tuesdays at 6 pm PST.
+1. You will be assigned an issue during the Product Manager meeting. Do the homework as it is part of the learning process before you get your project assignment.
 
 <a name="assignment"></a>
 ## Project Assignment
 
 Once you have contributed to the Product Management repository and are ready to take on your own project, you will be assigned to a project. Sometimes you will be assigned to work together with other product managers and collaborate on a project. If there is a project you are interested in joining, be sure to shadow that project for at least a couple of weeks and understand the project before asking to be assigned. If you are assigned a new project, you will need to provision the project using this [guide](https://github.com/hackforla/governance/issues/37).
+
+Your first task when you join a project is to grab an issue from the [prioritized backlog](https://github.com/hackforla/product-managment/projects/2#column-10573805) on the [Templates and Guides board](https://github.com/hackforla/product-managment/projects/2) and find that asset on your project, document how it was created and how your team is using it.  If there are no issues on the prioritized backlog, then bring that up at the next PM meeting. If a template does not already exist, add a card to the [icebox](https://github.com/hackforla/product-managment/projects/2#column-10573804).
 
 <a name="tools"></a>
 ## Tools
