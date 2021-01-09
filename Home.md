@@ -59,7 +59,7 @@ As the product manager, you are expected to run the project meetings efficiently
    1. UI/UX
    1. Product 
 1. Begin each meeting with reminding team members to update their issues. Start with the Review column and move to the In Progress column after.
-1. Do not spend too much time on one issue. Timebox each issue to 10 mins and state that you will return to that issue at the end of the meeting.
+1. Do not spend too much time on one issue. Timebox each issue to 10 mins and if it goes overtime, table the discussion and state that you will return to that issue at the end of the meeting.
 1. Once you've gone though the entire project board, make sure everyone has an assignment for the week.
 1. Create breakout rooms for any team members who need to have discussion time.
 
