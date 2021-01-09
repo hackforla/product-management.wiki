@@ -5,6 +5,7 @@ This guide is a working document and anyone may contribute to it. It should be u
 1. [In The Beginning](#beginning)
 1. [Project Assignment](#assignment)
 1. [Tools](#tools)
+1. [Product Documentation](#product)
 1. [Good Meeting Practices](#meetings)
 1. [Working With Team Members](#members)
 1. [Recruiting New Members](#recruiting)
@@ -35,6 +36,9 @@ Once you have contributed to the Product Management repository and are ready to 
 1. ~1Password~ - Guide is coming
 1. ~Figma~ - Guide is coming   
 1. [Miro](https://github.com/hackforla/product-management/projects/2)
+
+<a name="product"></a>
+## Product Documentation
 
 <a name="meetings"></a>
 ## Good Meeting Practices
