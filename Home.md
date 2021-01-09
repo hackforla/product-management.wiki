@@ -13,19 +13,28 @@ This guide is a working document and anyone may contribute to it. It should be u
 
 <a name="beginning"></a>
 ## In The Beginning
-New Product Managers will join the Product Management team and work on the 
+New Product Managers will join the Product Management team on the [Product Management repository](https://github.com/hackforla/product-management) and learn through shadowing other product managers. 
+
+The steps for onboarding are as follows:
+1. Join the [#product-management](https://hackforla.slack.com/archives/C010LNXH2JY) Slack channel.
+1. Join the [Product Management repository](https://github.com/hackforla/product-management) on GitHub.
+1. Join a project to shadow a product manager. You can find a list of all projects [here](https://www.hackforla.org/#projects). To shadow a project, join the Slack channel for that project and attend their weekly meetings.
+1. Attend the Product Manager community of practice meeting on alternate Tuesdays at 6 pm PST.
 
 <a name="assignment"></a>
 ## Project Assignment
 
+Once you have contributed to the Product Management repository and are ready to take on your own project, you will be assigned to a project. Sometimes you will be assigned to work together with other product managers and collaborate on a project. If there is a project you are interested in joining, be sure to shadow that project for at least a couple of weeks and understand the project before asking to be assigned.
+
 <a name="tools"></a>
 ## Tools
-1. Google Drive
-1. GitHub
-1. Slack
-1. 1Password
-1. Figma  
-1. Miro
+1. [Google Drive](https://github.com/hackforla/product-management/issues/49)
+1. ~GitHub~ - Guide is coming
+1. [Wiki](https://github.com/hackforla/product-management/issues/25)
+1. [Slack](https://github.com/hackforla/product-management/issues/50)
+1. ~1Password~ - Guide is coming
+1. ~Figma~ - Guide is coming   
+1. [Miro](https://github.com/hackforla/product-management/projects/2)
 
 <a name="meetings"></a>
 ## Good Meeting Practices
