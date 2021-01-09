@@ -18,7 +18,7 @@ New Product Managers will join the Product Management team on the [Product Manag
 
 The steps for onboarding are as follows:
 1. Join the [#product-management](https://hackforla.slack.com/archives/C010LNXH2JY) Slack channel.
-1. Join the [Product Management repository](https://github.com/hackforla/product-management) on GitHub.
+1. Get an invitation to the [Product Management repository](https://github.com/hackforla/product-management) on GitHub by following the instructions [here](https://github.com/hackforla/product-management).
 1. Join a project to shadow a product manager. You can find a list of all projects [here](https://www.hackforla.org/#projects). To shadow a project, join the Slack channel for that project and attend their weekly meetings.
 1. Attend the Product Manager community of practice meeting on alternate Tuesdays at 6 pm PST.
 
