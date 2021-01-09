@@ -44,8 +44,13 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 ## Product Documentation
 Guides coming soon for
 1. One Sheet
-1. OKRs
+1. Competitive Analysis
+1. OKRs and WBS
 1. Presentation Deck
+1. User Personas and Journeys
+1. Website Requirements Gathering
+1. Story Points
+1. Acceptance Criteria
 
 <a name="meetings"></a>
 ## Good Meeting Practices
