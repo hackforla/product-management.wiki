@@ -30,27 +30,55 @@ Once you have contributed to the Product Management repository and are ready to 
 <a name="tools"></a>
 ## Tools
 1. [Google Drive](https://github.com/hackforla/product-management/issues/49)
-1. ~GitHub~ - Guide is coming
+1. ~GitHub~ - Guide coming soon
 1. [Wiki](https://github.com/hackforla/product-management/issues/25)
 1. [Slack](https://github.com/hackforla/product-management/issues/50)
-1. ~1Password~ - Guide is coming
-1. ~Figma~ - Guide is coming   
+1. ~1Password~ - Guide coming soon
+1. ~Figma~ - Guide coming soon
 1. [Miro](https://github.com/hackforla/product-management/projects/2)
 
 <a name="product"></a>
 ## Product Documentation
+Guides coming soon for
+1. One Sheet
+1. OKRs
+1. Presentation Deck
 
 <a name="meetings"></a>
 ## Good Meeting Practices
+As the product manager, you are expected to run the project meetings efficiently so as to maximize the use of meeting time. 
+
+1. Prior to each meeting, remind team members to update their issues in the project board. This has two benefits
+   1. It allows for meeting time to be used for discussion instead of issue updating. 
+   1. Having members update their own issues also helps to automatically generate their contribution to the project. Members of the team with more contributions appear higher up on the contributors section of the project on the Hack for LA website.
+1. Before the meeting, organize the project board by grouping issues relating to the same types of roles together. The preferred sequence should be 
+   1. Developers
+   1. UI/UX
+   1. Product 
+1. Begin each meeting with reminding team members to update their issues. Start with the Review column and move to the In Progress column after.
+1. Do not spend too much time on one issue. Timebox each issue to 10 mins and state that you will return to that issue at the end of the meeting.
+1. Once you've gone though the entire project board, make sure everyone has an assignment for the week.
+1. Create breakout rooms for any team members who need to have discussion time.
 
 <a name="members"></a>
 ## Working With Team Members
+1. When joining a team, make the effort to introduce yourself and your background.
+1. As the product manager, you are a combination of product owner and project manager. Therefore it is important to get to know the team and understand their availability, working style and build a rapport with them.
+1. Make time to connect with team members 1 on 1 and check in on them when they haven't been turning up for meetings.
 
 <a name="recruiting"></a>
 ## Recruiting New Members
+1. When there are roles you need to fill in a project, you can use the [#new-joiner-orientation](https://hackforla.slack.com/archives/C04S7PNCU) channel on Slack to watch for new volunteers and invite them to your team.
+1. You can also fill out the [resource request spreadsheet](https://docs.google.com/spreadsheets/d/1xnrwTL4kCFhecLQmXwFWVPyWjgc3DC6aQYWq8ZF_QDI/edit#gid=0) so Hack for LA admins are aware of your team's needs.
 
 <a name="steppingup"></a>
 ## Stepping Up For The Organization
+1. Once you have eased into your role as the product manager of your project, continue to attend the Product Manager Community of Practice sessions and help to add documentation to the product management repository. Help improve the templates and guides available.
+1. As you become more familiar with your project, be a mentor and help new volunteers as they join. 
+1. Approach the Hack for LA leadership team to find out how else you can help the organization to grow.
 
 <a name="baton"></a>
 ## Passing The Baton
+1. When you find that life is getting in the way of volunteering, inform the Hack for LA team as soon as possible so they can start looking for a replacement.
+1. Recruit for a product manager to take your role and do it early enough (at least two weeks) so that you can walk them through onboarding.
+1. Ensure that your project has adequate documentation so that the next product manager is able to easily step into the role.
