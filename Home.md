@@ -34,7 +34,6 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 ## Tools
 1. [Google Drive](https://github.com/hackforla/product-management/issues/49)
 1. ~GitHub~ - Guide coming soon
-1. [Wiki](https://github.com/hackforla/product-management/issues/25)
 1. [Slack](https://github.com/hackforla/product-management/issues/50)
 1. ~1Password~ - Guide coming soon
 1. ~Figma~ - Guide coming soon
@@ -47,6 +46,7 @@ Guides coming soon for
 1. Competitive Analysis
 1. OKRs and WBS
 1. Presentation Deck
+1. [Wiki](https://github.com/hackforla/product-management/issues/25)
 1. User Personas and Journeys
 1. Website Requirements Gathering
 1. Story Points
