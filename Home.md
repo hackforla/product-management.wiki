@@ -1,4 +1,4 @@
-This guide is a working document and anyone may contribute to it. It should be used as a guide and modified to fit your project. 
+This guide is a working document and anyone may contribute to it by [submitting an issue](https://github.com/hackforla/product-management/issues/new?assignees=&labels=documentation&template=wiki-improvement-template.md&title=Wiki+Page+Update+%5BPage%5D) here. It should be used as a guide and modified to fit your project. 
 
 ## Contents
 
