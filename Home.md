@@ -43,6 +43,7 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 ## Product Documentation
 Guides coming soon for
 1. One Sheet
+1. Initial Issues
 1. Competitive Analysis
 1. OKRs and WBS
 1. Presentation Deck
