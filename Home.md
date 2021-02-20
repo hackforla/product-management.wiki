@@ -2,7 +2,7 @@ This guide is a working document and anyone may contribute to it by [submitting 
 
 ## Contents
 
-1. [In The Beginning](#beginning)
+1. [Getting Started](#started)
 1. [Project Assignment](#assignment)
 1. [Tools](#tools)
 1. [Product Documentation](#product)
@@ -12,16 +12,16 @@ This guide is a working document and anyone may contribute to it by [submitting 
 1. [Stepping Up For The Organization](#steppingup)
 1. [Passing The Baton](#baton)
 
-<a name="beginning"></a>
-## In The Beginning
+<a name="started"></a>
+## Getting Started
 New Product Managers will join the Product Management team on the [Product Management repository](https://github.com/hackforla/product-management) and learn through shadowing other product managers. 
 
 The steps for onboarding are as follows:
 1. Join the [#product-management](https://hackforla.slack.com/archives/C010LNXH2JY) Slack channel.
-1. Get an invitation to the [Product Management repository](https://github.com/hackforla/product-management) on GitHub by following the instructions [here](https://github.com/hackforla/product-management).
+1. Get an invitation to the [Product Management repository](https://github.com/hackforla/product-management) by filing up the team roster. If you have not done so, refer to the [ReadMe](https://github.com/hackforla/product-management/blob/master/README.md) and follow the instructions.
 1. Create your Product Manager Experience Profile card by creating an issue using [this template](https://github.com/hackforla/product-management/issues/new?assignees=&labels=feature%3A+experience+profile&template=product-manager-experience-profile.md&title=Experience+Profile%3A+%5BYour+Name%5D).
 1. Attend project meetings as an observer to shadow a product manager. You can find a list of all projects [here](https://www.hackforla.org/#projects). To shadow a project, join the Slack channel for that project and attend their weekly meetings.
-1. Attend the Product Manager community of practice meeting on Tuesdays at 6 pm PST and Fridays at 10 am PST via [Zoom](https://us02web.zoom.us/j/81435536017?pwd=eHNtNm5SVnpickxqUHRlbFJtS2tJUT09)
+1. Attend the weekly Product Manager community of practice meeting on Tuesdays at 6 pm PST and/or Fridays at 10 am PST via [Zoom](https://us02web.zoom.us/j/81435536017?pwd=eHNtNm5SVnpickxqUHRlbFJtS2tJUT09)
 1. You will be assigned an issue during the Product Manager meeting. Do the homework as it is part of the learning process before you get your project assignment.
 1. When you are ready for your project assignment, you can take a look at the open roles available on [this board](https://github.com/hackforla/product-management/projects/8).
 
@@ -79,8 +79,10 @@ As the product manager, you are expected to run the project meetings efficiently
 
 <a name="recruiting"></a>
 ## Recruiting New Members
-1. When there are roles you need to fill in a project, you can use the [#new-joiner-orientation](https://hackforla.slack.com/archives/C04S7PNCU) channel on Slack to watch for new volunteers and invite them to your team.
-1. You can also fill out the [resource request spreadsheet](https://docs.google.com/spreadsheets/d/1xnrwTL4kCFhecLQmXwFWVPyWjgc3DC6aQYWq8ZF_QDI/edit#gid=0) so Hack for LA admins are aware of your team's needs.
+When there are roles you need to fill in a project, here are the available paths:
+1. Post the role you require on the Open Roles board of its respective [Community of Practice](https://github.com/hackforla/communities-of-practice).
+1. Watch the [#new-joiner-orientation](https://hackforla.slack.com/archives/C04S7PNCU) channel on Slack for new volunteers and invite them to your team after they have attended an onboarding.
+1. Update your project "Looking for" on the Hack for LA website by [opening an issue](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature+-+Project+Info+and+Page&template=project-profile-card-review-and-update.md&title=Update+Project+Profile%3A+%5BProject+Name%5D) on their repository.
 
 <a name="steppingup"></a>
 ## Stepping Up For The Organization
