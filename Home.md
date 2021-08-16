@@ -55,6 +55,10 @@ Guides coming soon for
 1. Story Points
 1. Acceptance Criteria
 
+<a name="professional development"></a>
+## Professional Development
+1. [PM Interview Guide Link](https://docs.google.com/document/d/1GvEAtmFYpG1be2tcBADrlTCy4TTzNd0qGeit2voaOc4/edit)
+
 <a name="meetings"></a>
 ## Good Meeting Practices
 As the product manager, you are expected to run the project meetings efficiently so as to maximize the use of meeting time. 
