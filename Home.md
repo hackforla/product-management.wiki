@@ -47,6 +47,7 @@ Guides coming soon for
 1. [Agenda Format](Agenda-Format)
 1. [Onboard / offboard issue](Onboard-Offboard)
 1. [Weekly Label Check](Weekly-Label-Check)
+1. [Issue Formatting](Issue-Formatting)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
