@@ -44,6 +44,9 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 <a name="product"></a>
 ## Product Documentation
 Guides coming soon for
+1. [Agenda Format]()
+1. [Onboard / offboard issue]()
+1. [Weekly Label Check]()
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
