@@ -1,5 +1,11 @@
 # Onboarding and Offboarding
 
+## What is the process
+- An issue created 1 time on your project's repo, that you reuse every time someone enters and existing the project
+- Assigning the issue to the person being onboarded/offboarded and to the person doing the onboarding/offboarding.
+- Going through the required steps and filling out the checkboxes.
+- When complete, if there is no person still assigned, goes back into the icebox.  
+
 ## Why we need the processes
 ### Onboarding process
 - To make it easy to get someone added to your project  
@@ -13,6 +19,7 @@
 - Defined process, helps the PM keep track of how many people are in the project, which aids in recruitment planning
 - Keep the hackforLA.org website up to date for your project page
 
+Templates
 ### Product
 - Title of issue: ```Onboard & Offboard: Product```
 - [Preview Onboard & Offboard: Product template](https://github.com/hackforla/.github/issues/new?assignees=&labels=&template=onboard---offboard--product.md&title=Onboard+%26+Offboard%3A+Product)
