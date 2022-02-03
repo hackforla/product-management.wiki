@@ -19,7 +19,9 @@
 - Defined process, helps the PM keep track of how many people are in the project, which aids in recruitment planning
 - Keep the hackforLA.org website up to date for your project page
 
-Templates
+## Templates
+We need different templates for each type of member of team so that we can easily see what resources and permissions that person needs.
+
 ### Product
 - Title of issue: ```Onboard & Offboard: Product```
 - [Preview Onboard & Offboard: Product template](https://github.com/hackforla/.github/issues/new?assignees=&labels=&template=onboard---offboard--product.md&title=Onboard+%26+Offboard%3A+Product)
