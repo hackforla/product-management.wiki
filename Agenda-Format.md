@@ -20,7 +20,7 @@ Create a new issue from the Agenda Template
 
 ### If your repo has it own templates
 - Make a new issue
-- Copy the content from the [.github repo template folder](https://github.com/hackforla/.github/tree/main/.github/ISSUE_TEMPLATE)
+- Copy the content from the [.github repo create agenda issue template file](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/create-agenda.md), making sure to not copy the part between the dashes "---"
 
 ## Projects that are doing it
 
