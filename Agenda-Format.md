@@ -33,6 +33,7 @@ Create a new issue from the Agenda Template
    - Day your meeting happens.  If you have two meetings with the same group, specify which recurring items are for which meeting
 - Review assignments for each Team member
   - Add the link to the person assigned issues.  You can get a permanent link to that, by going to the issue tab, selecting Assignee and choosing their github.  Copying that URL will make it easy to see what issues they are assigned at any given time.
+  - Example for Bonnie on the Guides Team [Bonnie](https://github.com/hackforla/guides/issues/assigned/ExperimentsInHonesty)
 
 ## Projects that are doing it
 
