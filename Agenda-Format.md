@@ -1,7 +1,9 @@
 # Agenda and Meeting Minutes Format
 
 ## What
-A Standardized format for Team meeting agendas across the entire Hack for LA organization
+A Standardized format for Team meeting agendas across the entire Hack for LA organization which creates a issue you can use for a whole year, and that has a template inside of it.  You use the template text (that will live in your issue at the top) to create new comments for each new meeting. See screenshot below of an example from the Open Community Survey team
+
+
 
 ## Why
 - To make it easy for new pms to get started
