@@ -15,7 +15,7 @@ A Standardized format for Team meeting agendas across the entire Hack for LA org
 
 
 ## How to do it
-
+### Check to see how your team uses template issues
 Figure out if your project has their own template issues or uses the .github templates
 - Go to your repos "Code" tab
   - If you do not see the folder, then you can follow the steps under ```My Project's repo uses the template repo issues```
@@ -24,10 +24,10 @@ Figure out if your project has their own template issues or uses the .github tem
   
 - Some repos have their own templates, which can be seen by going to your repo  and looking for a folder called ISSUE_TEMPLATE
 
-### My Project's repo uses the template repo issues
+#### My Project's repo uses the template repo issues
 Create a new issue from the Agenda Template
 
-### My Project's repo has its own templates
+#### My Project's repo has its own templates
 - Make a new issue
 - Add title
   - Initials or Nick Name of project followed Who attends (PMs, All Team, UX, etc.) followed by ```Agenda and Meeting Minutes```
