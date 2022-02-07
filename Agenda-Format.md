@@ -17,7 +17,7 @@ A Standardized format for Team meeting agendas across the entire Hack for LA org
 ## How to do it
 
 Figure out if your project has their own template issues or uses the .github templates
-- Go to your repos "code" tab
+- Go to your repos "Code" tab
   - If you see a folder called ```.github/ISSUE_TEMPLATE``` then go to steps listed under My Project's repo has its own templates
   - If you do not see the folder, then you can follow the steps under ```My Project's repo uses the template repo issues```
   
