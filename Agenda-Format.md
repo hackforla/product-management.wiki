@@ -3,7 +3,7 @@
 ## What
 A Standardized format for Team meeting agendas across the entire Hack for LA organization which creates a issue you can use for a whole year, and that has a template inside of it.  You use the template text (that will live in your issue at the top) to create new comments for each new meeting. See screenshot below of an example from the Open Community Survey team
 
-
+<img src="https://user-images.githubusercontent.com/37763229/152837753-686606dc-1e63-4918-968f-05e772756b92.png" />
 
 ## Why
 - To make it easy for new pms to get started
