@@ -32,7 +32,7 @@ Create a new issue from the Agenda Template
 - Add title
   - Initials or Nick Name of project followed Who attends (PMs, All Team, UX, etc.) followed by ```Agenda and Meeting Minutes```
   - Example: [OCS: PM's meeting Agenda and Notes](https://github.com/hackforla/open-community-survey/issues/68)  (this is for the Open Community Survey project)
-  - Copy the format below and customize by replacing the items with Brackets with your project's details
+  - Copy the format below and customize by replacing the items and their brackets with your project's details
 ```
 [Initials of Team]: [Who attends] Agenda and Meeting Minutes
 ```
