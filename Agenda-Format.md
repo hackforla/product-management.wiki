@@ -8,13 +8,17 @@ A Standardized format for Team meeting agendas across the entire Hack for LA org
 - To provide a consistent experience to volunteers
 - To make it easy for teams and org leadership to add items to each other's agendas
 
-## Things to be aware of
+## Alternatives or things to know?
 All [template guides](https://github.com/hackforla/.github/tree/main/.github/ISSUE_TEMPLATE) can be found here in our [template repo](https://github.com/hackforla/.github)
 
 
 ## How to do it
-Create a new issue
-Copy the content from the template issue.  
+### If your repo uses the template repo issues
+Create a new issue from the Agenda Template
+
+### If your repo has it own templates
+- Make a new issue
+- Copy the content from the [.github repo template folder](https://github.com/hackforla/.github/tree/main/.github/ISSUE_TEMPLATE)
 
 ## Projects that are doing it
 
