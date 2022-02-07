@@ -36,7 +36,7 @@ Create a new issue from the Agenda Template
 ```
 [Initials of Team]: [Who attends] Agenda and Meeting Minutes
 ```
-- Copy the content from the [.github repo create agenda issue template file](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/create-agenda.md), making sure to not copy the part between the dashes "---"
+- Copy the content after the dashed part at the top (from ```### Overview``` onward) from the [.github repo create agenda issue template file](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/create-agenda.md)
 - Paste the content in your new issue
 
 ### Customize the content with your links
