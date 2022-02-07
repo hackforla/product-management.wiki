@@ -51,6 +51,8 @@ Create a new issue from the Agenda Template
    - Day your meeting happens.  If you have two meetings with the same group, specify which recurring items are for which meeting
   - Review assignments for each Team member
     - Add the link to the person's assigned issues.  You can get a permanent link to that, by going to the issue tab, selecting Assignee and choosing their github.  Copying that URL will make it easy to see what issues they are assigned at any given time.
+      - Example: 
+<img src"https://user-images.githubusercontent.com/37763229/152839504-5001e8da-1141-43c5-b887-93edfe8d7591.png" />
     - Example for Bonnie on the Guides Team [Bonnie](https://github.com/hackforla/guides/issues/assigned/ExperimentsInHonesty)
   - epic label link can be created by going to Issues tab, selecting epic label (if you have one), and copying the URL
 
