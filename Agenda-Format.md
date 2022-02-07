@@ -25,6 +25,11 @@ Create a new issue from the Agenda Template
   - Example: OSC: Agenda and Meeting Minutes  (this is for the Open Community Survey project)
 - Copy the content from the [.github repo create agenda issue template file](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/create-agenda.md), making sure to not copy the part between the dashes "---"
 - Paste the content in your new issue
+- Customize the content with your links
+  - Prework issues
+    - Weekly Label Check
+    - Recruitment Issues
+ - 
 
 ## Projects that are doing it
 
