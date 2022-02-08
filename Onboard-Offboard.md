@@ -1,7 +1,7 @@
 # Onboarding and Offboarding
 
 ## What is the process
-- An issue created 1 time on your project's repo, that you reuse every time someone enters and existing the project
+- An issue created 1 time on your project's repo, that you reuse every time someone enters and exists the project
 - Assigning the issue to the person being onboarded/offboarded and to the person doing the onboarding/offboarding.
 - Going through the required steps and filling out the checkboxes.
 - When complete, if there is no person still assigned, goes back into the icebox.  
