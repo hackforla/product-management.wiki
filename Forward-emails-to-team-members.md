@@ -1,0 +1,13 @@
+## Forward emails from the project's email account to a person on the team
+- How to add someone to the email account for the project
+  - Log in project email address (use 1password)
+  - Go to Forwarding POP/IMAP: https://mail.google.com/mail/u/0/#settings/fwdandpop
+  - Choose "Add a forwarding address" button
+  - Add the person's personal email address
+  - Have person accept invitation in their personal email
+  - Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
+  - Choose "Create a new filter"
+  - In the "To" field add the name of the project's email account you are in
+  - Choose Create Filter
+  - Choose Forward it to: Choose an address and select their personal email address from the drop down
+  - Choose Create Filter
