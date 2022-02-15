@@ -32,5 +32,8 @@ We need different templates for each type of member of team so that we can easil
 ### Tutorials Need for items from action list in template issue
 - How to [add someone to the email account for the project](Forward-emails-to-team-members)
 
+### Improvements Needed
+- "login to team account" needs more details
+
 ### Add Your Onboarding Issue Here
 - https://github.com/hackforla/access-the-data/issues/130 2022-02-15
