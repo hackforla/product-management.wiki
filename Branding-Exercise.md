@@ -22,4 +22,4 @@ The Brand Book helps define the voice and personality and values of a Brand, so 
 - [All Issues having to do with Brand Development](https://github.com/hackforla/internship/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+branding%22)
 - [Figma with the Brand Book](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A3)
 - [ FigJam Brand Exercise](https://www.figma.com/file/VgxjTXP3PJhzZxMeMURf2f/Branding-Exercise?node-id=0%3A1) -  for Brand Identity
-- https://github.com/hackforla/UI-UX/issues/256
+- [Create a Guide/Template: Building a Brand Book through Team Exercises](https://github.com/hackforla/UI-UX/issues/256)
