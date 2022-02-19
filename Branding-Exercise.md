@@ -23,3 +23,13 @@ The Brand Book helps define the voice and personality and values of a Brand, so 
 - [Figma with the Brand Book](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A3)
 - [ FigJam Brand Exercise](https://www.figma.com/file/VgxjTXP3PJhzZxMeMURf2f/Branding-Exercise?node-id=0%3A1) -  for Brand Identity
 - [Create a Guide/Template: Building a Brand Book through Team Exercises](https://github.com/hackforla/UI-UX/issues/256)
+
+
+### Next Steps for this  guidance to be relevant
+- Create templates for each of the steps
+  - Team works on mission statement (could be just one issue
+    - Each team* member reviews the mission statement to identify if they have suggestions or questions
+  - Each team member gets a tagline issue
+  - 
+
+*Each team member gets their own issue
