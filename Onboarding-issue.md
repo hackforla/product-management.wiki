@@ -17,3 +17,5 @@ Changelog
    - [ ] Tuesday UX Research meeting
    - [ ] Wednesday PM meeting (ad-hoc)
    - [ ] Thursday All-team meeting
+- [ ] WIKI
+  - [ ] move to new place on team page
