@@ -35,6 +35,9 @@ We need different templates for each type of member of team so that we can easil
 ### Improvements Needed
 - "login to team account" needs more details
 
+### Template editing link (for Org rep)
+[.github>settings>setup templates](https://github.com/hackforla/.github/issues/templates/edit)
+
 ### Add Your Onboarding Issue Here
 - https://github.com/hackforla/access-the-data/issues/130 2022-02-15
 - https://github.com/hackforla/internship/issues/123 2022-02-23
