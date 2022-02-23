@@ -23,7 +23,15 @@ Changelog
 - [ ] WIKI
   - [ ] move to new place on team page
 ```
+
+#### Resources
+```
+- WIKI team page: https://github.com/hackforla/internship/wiki/The-Team
+- Figma [Internship Figma]
+```
+
 ### Changed
+#### Resources
 from: 
 - 1password.com
 to: 
