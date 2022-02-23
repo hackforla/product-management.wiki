@@ -4,6 +4,9 @@ Changelog
 ### Added 
 #### Onboard
 ```
+- [ ] Slack channel membership
+  - [ ] [insert name of channel]
+  - [ ] [insert name of 2nd channel]
 - [ ] Add to Google calendar invites
    - [ ] Monday PM meeting
    - [ ] Tuesday BA meeting
