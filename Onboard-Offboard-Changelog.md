@@ -30,7 +30,7 @@ Onboard Offboard Changelog
 ### Resources
 ```
 - WIKI team page: https://github.com/hackforla/[Replace with name of your project]/wiki/The-Team
-- [Replace with name of your project Figma]()
+- [Replace with name of your project Figma]
 ```
 
 #### After the resources section and before the org template link
