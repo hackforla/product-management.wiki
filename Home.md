@@ -49,6 +49,7 @@ Guides coming soon for
 1. [Weekly Label Check](Weekly-Label-Check)
 1. [Issue Formatting](Issue-Formatting)
 1. [Branding Exercise](Branding-Exercise)
+1. [Milestones](Milestones)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
