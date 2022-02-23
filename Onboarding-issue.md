@@ -7,3 +7,4 @@ Changelog
    - [ ] Tuesday UX Research meeting
    - [ ] Wednesday PM meeting (ad-hoc)
    - [ ] Thursday All-team meeting
+- [ ] Add to team page on Wiki
