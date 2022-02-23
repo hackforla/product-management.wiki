@@ -30,6 +30,11 @@ Changelog
 - Figma [Internship Figma]
 ```
 
+#### After the resources section and before the org template link
+```
+---
+```
+
 ### Changed
 #### Resources
 from: 
