@@ -2,8 +2,8 @@ Changelog
 
 2022-02-23
 ### Added 
-```
 #### Onboard
+```
 - [ ] Add to Google calendar invites
    - [ ] Monday PM meeting
    - [ ] Tuesday BA meeting
@@ -12,8 +12,8 @@ Changelog
    - [ ] Thursday All-team meeting
 - [ ] Add to team page on Wiki
 ```
-```
 #### Offboard
+```
 - [ ] Remove from Google calendar invite
    - [ ] Monday PM meeting
    - [ ] Tuesday BA meeting
@@ -24,9 +24,8 @@ Changelog
   - [ ] move to new place on team page
 ```
 
-
-```
 ### Resources
+```
 - WIKI team page: https://github.com/hackforla/internship/wiki/The-Team
 - Figma [Internship Figma]
 ```
