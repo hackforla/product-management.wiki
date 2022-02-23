@@ -38,3 +38,7 @@ We need different templates for each type of member of team so that we can easil
 ### Add Your Onboarding Issue Here
 - https://github.com/hackforla/access-the-data/issues/130 2022-02-15
 - https://github.com/hackforla/internship/issues/123 2022-02-23
+
+### Changelog
+What got added to the template when
+- [Changelog](https://github.com/hackforla/product-management/wiki/Onboard-Offboard-Changelog)
