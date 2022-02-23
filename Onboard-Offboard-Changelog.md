@@ -33,11 +33,6 @@ Onboard Offboard Changelog
 - [Replace with name of your project Figma]
 ```
 
-#### After the resources section and before the org template link
-```
----
-```
-
 ### Changed
 #### Resources
 from: 
@@ -45,4 +40,13 @@ from:
 to: 
 ```
 - [1password.com](https://1password.com/)
+```
+
+from:
+
+to:
+```
+---
+[org template](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/onboard---offboard--product.md) updated 2022-02-23
+[Changelog](https://github.com/hackforla/product-management/wiki/Onboard-Offboard-Changelog)
 ```
