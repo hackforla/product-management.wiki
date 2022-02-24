@@ -8,11 +8,11 @@ Onboard Offboard Changelog
   - [ ] [insert name of channel]
   - [ ] [insert name of 2nd channel]
 - [ ] Add to Google calendar invites
-   - [ ] Monday PM meeting
-   - [ ] Tuesday BA meeting
-   - [ ] Tuesday UX Research meeting
-   - [ ] Wednesday PM meeting (ad-hoc)
-   - [ ] Thursday All-team meeting
+   - [ ] [DAY - PM meeting]
+   - [ ] [DAY - BA meeting]
+   - [ ] [DAY - UX Research meeting]
+   - [ ] [DAY - All-team meeting]
+   - [ ] [DAY - Design team meeting]
 - [ ] Add to team page on Wiki
 ```
 #### Offboard
