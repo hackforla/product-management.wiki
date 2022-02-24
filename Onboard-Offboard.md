@@ -40,9 +40,11 @@ We need different templates for each type of member of team so that we can easil
 
 ### Add Your Onboarding Issue Here
 - https://github.com/hackforla/access-the-data/issues/130 2022-02-15
+- https://github.com/hackforla/tdm-calculator/issues/1048 2022-02-22
 - https://github.com/hackforla/internship/issues/123 2022-02-23
 - https://github.com/hackforla/design-systems/issues/353 2022-02-23
 - https://github.com/hackforla/lucky-parking/issues/342 2022-02-24
+
 
 
 ### Changelog
