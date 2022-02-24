@@ -18,11 +18,11 @@ Onboard Offboard Changelog
 #### Offboard
 ```
 - [ ] Remove from Google calendar invite
-   - [ ] Monday PM meeting
-   - [ ] Tuesday BA meeting
-   - [ ] Tuesday UX Research meeting
-   - [ ] Wednesday PM meeting (ad-hoc)
-   - [ ] Thursday All-team meeting
+   - [ ] [DAY - PM meeting]
+   - [ ] [DAY - BA meeting]
+   - [ ] [DAY - UX Research meeting]
+   - [ ] [DAY - All-team meeting]
+   - [ ] [DAY - Design team meeting]
 - [ ] WIKI
   - [ ] move to new place on team page
 ```
