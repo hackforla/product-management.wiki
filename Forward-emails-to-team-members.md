@@ -11,3 +11,7 @@
   - Choose Create Filter
   - Choose Forward it to: Choose an address and select their personal email address from the drop down
   - Choose Create Filter (create a new filter for each team member)
+
+## Remove team members from forwarding
+- Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
+- Choose the delete option next to each email filter for the person you want to remove 
