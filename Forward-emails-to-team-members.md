@@ -1,6 +1,7 @@
 ## Forward emails from the project's email account to a person on the team
 - How to add someone to the email account for the project
   - Log in project email address (use 1password)
+  - Go to settings (its the gear icon)
   - Go to Forwarding POP/IMAP: https://mail.google.com/mail/u/0/#settings/fwdandpop
   - Choose "Add a forwarding address" button
   - Add the person's personal email address (one by one for multiple team members)
