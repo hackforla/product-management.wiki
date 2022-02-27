@@ -7,6 +7,7 @@
   - Choose "Add a forwarding address" button
   - Add the person's personal email address (one by one for multiple team members)
   - Have person accept invitation in their personal email
+  - after all the people you want to add have confirmed that they have accepted, reload gmail
   - Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
   - Choose "Create a new filter"
   - In the "To" field add the name of the project's email account you are in
