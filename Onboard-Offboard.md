@@ -37,10 +37,7 @@ We need different templates for each type of member of team so that we can easil
   - Change with ```login to team email account```
 - Add how to remove people from the email account to the tutorial above (added, needs to be tested)
 - Add a checkbox to confirm that they have added their name to their GitHub account, so that when people try to assign issues to them, it's easy to find them.
-  - 
-```
-- [ ] Check their GitHub handle by assigning them to this issue, to see if they have added their name, so that you don't have to memorize their handle
-```
+  - ```- [ ] Check their GitHub handle by assigning them to this issue, to see if they have added their name, so that you don't have to memorize their handle```
 
 ### Template editing link (for Org rep)
 [.github>settings>setup templates](https://github.com/hackforla/.github/issues/templates/edit)
