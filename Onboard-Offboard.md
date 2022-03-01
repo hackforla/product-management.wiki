@@ -34,6 +34,7 @@ We need different templates for each type of member of team so that we can easil
 
 ### Improvements Needed
 - "login to team account" needs more details
+  - Change with ```login to team email account```
 - Add how to remove people from the email account to the tutorial above (added, needs to be tested)
 - Add a checkbox to confirm that they have added their name to their GitHub account, so that when people try to assign issues to them, it's easy to find them.
 
