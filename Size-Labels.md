@@ -1,0 +1,11 @@
+# Points for Repos
+
+Google Sheet: GitHub: [Point System Labels](https://docs.google.com/spreadsheets/d/1q0g4049PVFAK2Nc6gglapnlFouqSfne1AiSP_gDeyLY/edit#gid=0)
+| label       | Description                             |
+| ----------- | --------------------------------------- |
+| size: 1pt   | Can be done in 6 hours or less          |
+| size: 2pt   | Can be done in 7-12 hours               |
+| size: 3pt   | Can be done in 13-18 hours              |
+| size: 5pt   | Can be done in 19-30 hours              |
+| size: 8pt   | Can be done in 31-48 hours              |
+| size: 13+pt | Must be broken down into smaller issues |
