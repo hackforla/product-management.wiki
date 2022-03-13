@@ -54,6 +54,7 @@ Guides coming soon for
 1. [Calendar Invites](Calendar-invites)
 1. [Size Labels](Size-Labels)
 1. [Google Drive Migration](Google-Drive-Migration)
+1. [Add Facebook Admin](Add-Facebook-Admin)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
