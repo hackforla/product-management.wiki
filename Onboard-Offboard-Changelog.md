@@ -1,5 +1,15 @@
 Onboard Offboard Changelog
 
+2022-03-16
+### Added 
+```
+#### Onboard
+- [ ] Grant access to Zoom Meeting Setup spreadsheet
+```
+```
+#### Offboard
+- [ ] Revoke access to Zoom Meeting Setup spreadsheet
+```
 2022-02-23
 ### Added 
 #### Onboard
