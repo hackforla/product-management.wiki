@@ -52,6 +52,7 @@ We need different templates for each type of member of team so that we can easil
 - https://github.com/hackforla/lucky-parking/issues/342 2022-02-24
 - https://github.com/hackforla/tdm-calculator/issues/1048 2022-02-24
 - https://github.com/hackforla/ballotnav/issues/468 2022-03-08
+- https://github.com/civictechindex/CTI-website-frontend/issues/1180 2022-03-17
 
 
 
