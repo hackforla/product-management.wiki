@@ -77,7 +77,7 @@ We need different templates for each type of member of team so that we can easil
 - [VRMS](https://github.com/hackforla/vrms)
 - [Hack for LA's Website](https://github.com/hackforla/website)
   - https://github.com/hackforla/website/issues/2688 2022-01-16
-- [Youth Justice Nav](https://github.com/hackforla/YouthJusticeNav/
+- [Youth Justice Nav](https://github.com/hackforla/YouthJusticeNav/)
 
 ### Changelog
 What got added to the template when
