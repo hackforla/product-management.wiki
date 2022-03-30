@@ -43,18 +43,41 @@ We need different templates for each type of member of team so that we can easil
 [.github>settings>setup templates](https://github.com/hackforla/.github/issues/templates/edit)
 
 ### Add Your Onboarding Issue Here and the date last updated.
-- https://github.com/hackforla/website/issues/2688 2022-01-16
-- https://github.com/hackforla/expunge-assist/issues/456 2022-02-10
-- https://github.com/hackforla/access-the-data/issues/130 2022-02-15
-- https://github.com/hackforla/GreenEarthOS/issues/102 2022-02-21
-- https://github.com/hackforla/internship/issues/123 2022-02-23
-- https://github.com/hackforla/design-systems/issues/353 2022-02-23
-- https://github.com/hackforla/lucky-parking/issues/342 2022-02-24
-- https://github.com/hackforla/tdm-calculator/issues/1048 2022-02-24
-- https://github.com/hackforla/ballotnav/issues/468 2022-03-08
-- https://github.com/civictechindex/CTI-website-frontend/issues/1180 2022-03-17
-
-
+#### Projects to check
+- [100 Automations](https://github.com/100automations/website)
+- [311 Data](https://github.com/hackforla/311-data)
+- [Access the Data](https://github.com/hackforla/access-the-data)
+  - https://github.com/hackforla/access-the-data/issues/130 2022-02-15
+- [BallotNav](https://github.com/hackforla/ballotnav)
+  - https://github.com/hackforla/ballotnav/issues/468 2022-03-08
+- [Brigade Organizer's Playbook](https://github.com/codeforamerica/brigade-playbook)
+- [Civic Tech Index](https://github.com/civictechindex/CTI-website-frontend)
+  - https://github.com/civictechindex/CTI-website-frontend/issues/1180 2022-03-17
+- [Civic Tech Jobs](https://github.com/hackforla/CivicTechJobs)
+- [Civic Tech Structure](https://github.com/hackforla/civic-tech-structure)
+- [Data Science Projects](https://github.com/hackforla/data-science)
+- [Design Systems](https://github.com/hackforla/design-systems)
+  - https://github.com/hackforla/design-systems/issues/353 2022-02-23
+- [Engage](https://github.com/hackla-engage)
+- [Expunge-Assist (formerly known as Record Clearance)](https://github.com/hackforla/expunge-assist)
+  - https://github.com/hackforla/expunge-assist/issues/456 2022-02-10
+- [Food Oasis](https://github.com/hackforla/food-oasis)
+- [GreenEarthOS](https://github.com/hackforla/climate-project)
+  - https://github.com/hackforla/GreenEarthOS/issues/102 2022-02-21
+- [Guides](https://github.com/hackforla/guides) 
+- [HomeUniteUs](https://github.com/hackforla/homeuniteus)
+- [Internship project](https://github.com/hackforla/internship)
+  - https://github.com/hackforla/internship/issues/123 2022-02-23
+- [Lucky Parking](https://github.com/hackforla/lucky-parking)
+  - https://github.com/hackforla/lucky-parking/issues/342 2022-02-24
+- [Open Community Survey](https://github.com/hackforla/open-community-survey)
+- [People Depot](https://github.com/hackforla/peopledepot)
+- [TDM Calculator](https://github.com/hackforla/tdm-calculator)
+  - https://github.com/hackforla/tdm-calculator/issues/1048 2022-02-24
+- [VRMS](https://github.com/hackforla/vrms)
+- [Hack for LA's Website](https://github.com/hackforla/website)
+  - https://github.com/hackforla/website/issues/2688 2022-01-16
+- [Youth Justice Nav](https://github.com/hackforla/YouthJusticeNav/
 
 ### Changelog
 What got added to the template when
