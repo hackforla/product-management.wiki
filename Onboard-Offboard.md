@@ -45,6 +45,7 @@ We need different templates for each type of member of team so that we can easil
 ### Add Your Onboarding Issue Here and the date last updated.
 #### Projects to check
 - [100 Automations](https://github.com/100automations/website)
+  - https://github.com/100Automations/Website/issues/504 2022-02-05
 - [311 Data](https://github.com/hackforla/311-data)
 - [Access the Data](https://github.com/hackforla/access-the-data)
   - https://github.com/hackforla/access-the-data/issues/130 2022-02-15
