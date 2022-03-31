@@ -55,6 +55,7 @@ We need different templates for each type of member of team so that we can easil
 - [Civic Tech Index](https://github.com/civictechindex/CTI-website-frontend)
   - https://github.com/civictechindex/CTI-website-frontend/issues/1180 2022-03-17
 - [Civic Tech Jobs](https://github.com/hackforla/CivicTechJobs)
+  - https://github.com/hackforla/CivicTechJobs/issues/181 2022-03-14
 - [Civic Tech Structure](https://github.com/hackforla/civic-tech-structure)
 - [Design Systems](https://github.com/hackforla/design-systems)
   - https://github.com/hackforla/design-systems/issues/353 2022-02-23
