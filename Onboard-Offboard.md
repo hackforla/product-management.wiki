@@ -56,7 +56,6 @@ We need different templates for each type of member of team so that we can easil
   - https://github.com/civictechindex/CTI-website-frontend/issues/1180 2022-03-17
 - [Civic Tech Jobs](https://github.com/hackforla/CivicTechJobs)
 - [Civic Tech Structure](https://github.com/hackforla/civic-tech-structure)
-- [Data Science Projects](https://github.com/hackforla/data-science)
 - [Design Systems](https://github.com/hackforla/design-systems)
   - https://github.com/hackforla/design-systems/issues/353 2022-02-23
 - [Engage](https://github.com/hackla-engage)
@@ -83,6 +82,14 @@ We need different templates for each type of member of team so that we can easil
   - https://github.com/hackforla/website/issues/2688 2022-01-16
 - [Youth Justice Nav](https://github.com/hackforla/YouthJusticeNav/)
   -  Team onboard/offboard: https://github.com/hackforla/YouthJusticeNav/issues/62
+
+#### CoPs
+- [Engineering](https://github.com/hackforla/engineering)
+- [Product Management](https://github.com/hackforla/product-management)
+- [Data Science Projects](https://github.com/hackforla/data-science)
+- [UI/UX](https://github.com/hackforla/ui-ux)
+- [Marketing and Fundraising](https://github.com/hackforla/)
+- [DevOps](https://github.com/hackforla/ops)
 
 ### Changelog
 What got added to the template when
