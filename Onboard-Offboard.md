@@ -88,8 +88,10 @@ We need different templates for each type of member of team so that we can easil
 - [Product Management](https://github.com/hackforla/product-management)
 - [Data Science Projects](https://github.com/hackforla/data-science)
 - [UI/UX](https://github.com/hackforla/ui-ux)
-- [Marketing and Fundraising](https://github.com/hackforla/)
+  - https://github.com/hackforla/UI-UX/issues/244
+- [Marketing and Fundraising](https://github.com/hackforla/marketing)
 - [DevOps](https://github.com/hackforla/ops)
+- [Revenue](https://github.com/hackforla/revenue)
 
 ### Changelog
 What got added to the template when
