@@ -63,15 +63,18 @@ We need different templates for each type of member of team so that we can easil
 - [Expunge-Assist (formerly known as Record Clearance)](https://github.com/hackforla/expunge-assist)
   - https://github.com/hackforla/expunge-assist/issues/456 2022-02-10
 - [Food Oasis](https://github.com/hackforla/food-oasis)
+  - https://github.com/hackforla/food-oasis/issues/1156
 - [GreenEarthOS](https://github.com/hackforla/climate-project)
   - https://github.com/hackforla/GreenEarthOS/issues/102 2022-02-21
 - [Guides](https://github.com/hackforla/guides) 
+  - https://github.com/hackforla/guides/issues/92
 - [HomeUniteUs](https://github.com/hackforla/homeuniteus)
 - [Internship project](https://github.com/hackforla/internship)
   - https://github.com/hackforla/internship/issues/123 2022-02-23
 - [Lucky Parking](https://github.com/hackforla/lucky-parking)
   - https://github.com/hackforla/lucky-parking/issues/342 2022-02-24
 - [Open Community Survey](https://github.com/hackforla/open-community-survey)
+  - https://github.com/hackforla/open-community-survey/issues/92
 - [People Depot](https://github.com/hackforla/peopledepot)
 - [TDM Calculator](https://github.com/hackforla/tdm-calculator)
   - https://github.com/hackforla/tdm-calculator/issues/1048 2022-02-24
@@ -79,6 +82,7 @@ We need different templates for each type of member of team so that we can easil
 - [Hack for LA's Website](https://github.com/hackforla/website)
   - https://github.com/hackforla/website/issues/2688 2022-01-16
 - [Youth Justice Nav](https://github.com/hackforla/YouthJusticeNav/)
+  -  Team onboard/offboard: https://github.com/hackforla/YouthJusticeNav/issues/62
 
 ### Changelog
 What got added to the template when
