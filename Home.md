@@ -56,6 +56,7 @@ Guides coming soon for
 1. [Google Drive Migration](Google-Drive-Migration)
 1. [Add Facebook Admin](Add-Facebook-Admin)
 1. [Communication Guide](Communication-Guide)
+1. [Mail Merge](Mail-Merge)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
