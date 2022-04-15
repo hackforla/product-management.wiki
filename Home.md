@@ -51,7 +51,7 @@ Guides coming soon for
 1. [Issue Formatting](Issue-Formatting)
 1. [Branding Exercise](Branding-Exercise)
 1. [Milestones](Milestones)
-1. [Calendar Invites](Calendar-invites)
+1. [Team Calendaring](Team-Calendaring)
 1. [Size Labels](Size-Labels)
 1. [Google Drive Migration](Google-Drive-Migration)
 1. [Add Facebook Admin](Add-Facebook-Admin)
