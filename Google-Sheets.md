@@ -31,3 +31,11 @@ In order to make your spreadsheets easier to read and navigate, please do some b
 ![image](https://user-images.githubusercontent.com/37763229/163852852-6753c32d-66a2-479a-b95d-78bc90e23847.png)
 </details>
 
+## Extra
+- Adding logo
+  - We often share spreadsheets with our stakeholders, adding the project logo and contact information is always a good idea.  
+- Cover page
+  - You can use this for instructions
+  - Good place to put the logo and contact info
+  - Anything else you think would make this spreadsheet next level while not negatively impacting it's performance.
+
