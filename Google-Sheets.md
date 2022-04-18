@@ -10,11 +10,17 @@ In order to make your spreadsheets easier to read and navigate, please do some b
 * Click a corner cell of the range you're wanting to delete.
 * Hold CTRL+SHIFT+[arrow key] to select all cells in the row & column, depending on direction, until you hit a cell with a value or the edge of your sheet
 * If your row & column has values, then the selection will stop at the first empty cell or the edge of your sheet
-* Go to the Edit menu at the top of the file and open it.
-* Select Delete and delete the selected range
+* Either right click or use Edit menu and delete the selected Row range
 
 <details>
 <summary>Before Image</summary>
 
 ![image](https://user-images.githubusercontent.com/37763229/163851917-863db8e4-afa5-4e21-ba02-f53ef61ae1da.png)
 </details>
+
+<details>
+<summary>After Image</summary>
+
+![image](https://user-images.githubusercontent.com/37763229/163852852-6753c32d-66a2-479a-b95d-78bc90e23847.png)
+</details>
+
