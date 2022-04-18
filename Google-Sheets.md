@@ -12,3 +12,9 @@ In order to make your spreadsheets easier to read and navigate, please do some b
 * If your row & column has values, then the selection will stop at the first empty cell or the edge of your sheet
 * Go to the Edit menu at the top of the file and open it.
 * Select Delete and delete the selected range
+
+<details>
+<summary>Before Image</summary>
+
+![image](https://user-images.githubusercontent.com/37763229/163851917-863db8e4-afa5-4e21-ba02-f53ef61ae1da.png)
+</details>
