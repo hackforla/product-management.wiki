@@ -58,6 +58,7 @@ Guides coming soon for
 1. [Communication Guide](Communication-Guide)
 1. [Mail Merge](Mail-Merge)
 1. [Recruitment](Recruitment)
+1. [Google Sheets](Google-Sheets)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
