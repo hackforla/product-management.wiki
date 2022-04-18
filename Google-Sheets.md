@@ -1,0 +1,14 @@
+## Google Sheets Hack for LA formatting requirements
+
+### Title
+- Should be the initials of the project (e.g. EA: Drive Migration is Expunge Assist's Drive migration tracking spreadsheet)
+
+###
+
+### Remove extra rows and columns
+In order to make your spreadsheets easier to read and navigate, please do some basic cleanup of unnecessary rows and columns
+* Click a corner cell of the range you're wanting to delete.
+* Hold CTRL+SHIFT+[arrow key] to select all cells in the row & column, depending on direction, until you hit a cell with a value or the edge of your sheet
+* If your row & column has values, then the selection will stop at the first empty cell or the edge of your sheet
+* Go to the Edit menu at the top of the file and open it.
+* Select Delete and delete the selected range
