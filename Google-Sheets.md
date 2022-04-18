@@ -19,14 +19,15 @@ In order to make your spreadsheets easier to read and navigate, please do some b
 * If your row & column has values, then the selection will stop at the first empty cell or the edge of your sheet
 * Either right click or use Edit menu and delete the selected Row range
 
+Select the arrow to see images:
 <details>
-<summary>Select the arrow to see Before Image</summary>
+<summary>Before Image</summary>
 
 ![image](https://user-images.githubusercontent.com/37763229/163851917-863db8e4-afa5-4e21-ba02-f53ef61ae1da.png)
 </details>
 
 <details>
-<summary>Select the arrow to see After Image</summary>
+<summary>After Image</summary>
 
 ![image](https://user-images.githubusercontent.com/37763229/163852852-6753c32d-66a2-479a-b95d-78bc90e23847.png)
 </details>
