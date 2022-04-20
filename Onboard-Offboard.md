@@ -1,6 +1,7 @@
 # Onboarding and Offboarding
 
 ## What is the process
+- A page created on your project repo's wiki (see [template](https://github.com/hackforla/product-management/wiki/project-wiki-template:-onboarding-resources))
 - An issue created 1 time on your project's repo, that you reuse every time someone enters and exists the project
 - Assigning the issue to the person being onboarded/offboarded and to the person doing the onboarding/offboarding.
 - Going through the required steps and filling out the checkboxes.
