@@ -40,6 +40,7 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 1. ~1Password~ - Guide coming soon
 1. ~Figma~ - Guide coming soon
 1. [Miro](https://github.com/hackforla/product-management/projects/2)
+1. Timer (shared by creating your own url): https://cuckoo.team/
 
 <a name="product"></a>
 ## Product Documentation
