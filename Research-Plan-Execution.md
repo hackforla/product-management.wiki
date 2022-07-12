@@ -1,0 +1,17 @@
+## Components of a delivered research plan are
+- template for all your documents that represents project
+- wiki page
+- label
+- Issues
+- Research Plan (internal)
+- Timeline
+- Forms/Survey/Script
+- emails text (if required)
+- recruitment plan (if required)
+  - identification of recruitment channels
+  - messaging for each type of channel 
+  - interest forms
+  - evaluation criteria
+- Consent Plan
+  - Research Plan (external) - this is a subset of the internal
+  - Form
