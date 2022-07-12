@@ -57,6 +57,7 @@ Guides coming soon for
 1. [Google Drive Migration](Google-Drive-Migration)
 1. [Add Facebook Admin](Add-Facebook-Admin)
 1. [Communication Guide](Communication-Guide)
+1. [Research Plan Execution](Research-Plan-Execution)
 1. [Mail Merge](Mail-Merge)
 1. [Recruitment](Recruitment)
 1. [Google Sheets](Google-Sheets)
