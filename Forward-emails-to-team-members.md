@@ -11,7 +11,7 @@
   - Go to settings (its the gear icon)
   - Go to See all settings
   - Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
-  - Choose "Create new filter"
+  - Choose "Create filter"
   - In the "To" field add the name of the project's email account you are in
   - Choose Create Filter
   - Choose Forward it to: Choose an address and select their personal email address from the drop down
