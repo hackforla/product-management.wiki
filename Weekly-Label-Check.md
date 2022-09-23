@@ -5,6 +5,7 @@
 ### Example of Weekly Label check issues
 - https://github.com/hackforla/open-community-survey/issues/67
 - https://github.com/hackforla/data-science/issues/149
+- https://github.com/hackforla/guides/issues/120
 
 
 ### Template
