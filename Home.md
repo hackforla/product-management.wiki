@@ -63,6 +63,7 @@ Guides coming soon for
 1. [Google Sheets](Google-Sheets)
 1. [On disability](https://sites.google.com/lacity.org/universaldesign/about-us)
 1. [Icon and Emoji Legend](https://github.com/hackforla/product-management/wiki/Icon-and-Emoji-Legend)
+1. [SCORE example](score)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
