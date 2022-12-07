@@ -14,16 +14,15 @@ If it is not setup this way, please do the following
 - log into email account for project using instructions here: [Guide: Log into a Google Account with 2-Step Verification Using 1Password](https://docs.google.com/document/d/1hL3gYqoV6EWl4bUa2VYLgq0N__CjTvSw4Da2M4x2Hxk/edit)
 - Access the 'Forwarding and POP/IMAP' by using 1 of 2 methods 
   - Method 1
-    - copying 
-```
-https://mail.google.com/mail/u/0/#settings/fwdandpop
-```
-    pasting it in the Google account window you just logged into
+    - copying and pasting it in the Google account window you just logged into
+    ```
+    https://mail.google.com/mail/u/0/#settings/fwdandpop
+    ```
   - Method 2
     - Go to Gmail.com
     - Choose the Setting Gear ![image](https://user-images.githubusercontent.com/37763229/206314335-af586372-13d9-4f72-96e5-f21fd9bb752b.png)
     - Choose `See all settings` button
-    - Choose Forwarding and POP/IMAP menu item
+    - Choose `Forwarding and POP/IMAP` menu item
 - Select 'Add a forwarding address' button
 - paste in resource 3.0
 - Select `Next` button
