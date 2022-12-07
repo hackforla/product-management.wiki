@@ -1,6 +1,7 @@
 ## Forward all Incoming Emails from your project account to Our Organization Email account
 This should already be setup on your project, if it is not setup this way, please do the following
 <img src="https://user-images.githubusercontent.com/37763229/206310739-4c446265-37da-4e50-af31-913d87ad962f.png" width=500px>
+<br>*Special note: the email might change names, but will still be a role hackforla.org email account
 
 ### Log into the Email Account 
 - [Guide: Log into a Google Account with 2-Step Verification Using 1Password](https://docs.google.com/document/d/1hL3gYqoV6EWl4bUa2VYLgq0N__CjTvSw4Da2M4x2Hxk/edit)
