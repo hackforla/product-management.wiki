@@ -35,7 +35,7 @@ If it is not setup this way, please do the following
 - Confirm it looks like this 
 <img src="https://user-images.githubusercontent.com/37763229/206310739-4c446265-37da-4e50-af31-913d87ad962f.png" width=500px>
 
-- Scroll to the bottom of the page and Select 'Save Changes'
+- Scroll to the bottom of the page and Select `Save Changes`
 
 
 ### Resources/Instructions
