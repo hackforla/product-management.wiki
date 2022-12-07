@@ -24,10 +24,10 @@ If it is not setup this way, please do the following
     - Choose `See all settings` button
     - Choose `Forwarding and POP/IMAP` menu item
 - Select `Add a forwarding address` button
-- paste in 
-```
-hfla-email-all@hackforla.org
-```
+- copy and paste in 
+   ```
+   hfla-email-all@hackforla.org
+   ```
 - Select `Next` button
 - Select `Proceed` button
 - Select `OK` button
