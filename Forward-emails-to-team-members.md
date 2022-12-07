@@ -1,5 +1,5 @@
 ## Forwarding project account's Gmail
-It's important to forward your project's email accounts correctly so that you don't miss any messages coming in for your project
+It's important to forward your project's email accounts correctly so that you don't miss any messages coming in for your project, and to disincentivize people from sending emails from their personal email addresses in order to be able to monitor incoming project messages.
 
 ### Who should get forwarded the emails?
 * The organization gets a copy of all mail
