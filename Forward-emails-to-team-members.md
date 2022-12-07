@@ -38,20 +38,6 @@ If it is not setup this way, please do the following
 - Scroll to the bottom of the page and Select `Save Changes`
 
 
-### Resources/Instructions
-1.0 
-2.0
-```
-https://mail.google.com/mail/u/0/#settings/fwdandpop
-```
-
-3.0
-```
-hfla-email-all@hackforla.org
-```
-
-
-
 ### Forward emails from the project's email account to a person on the team
 - How to add someone to the email account for the project
   - Log in project email address (use 1password)
