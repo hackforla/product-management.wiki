@@ -14,6 +14,7 @@ If it is not setup, please do the following
 * Click on 'Add a forwarding address' and follow steps
 * In the drop down, choose [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org)
 * Click on 'Save Changes'
+
 *Special note: the email might change names, but will still be a role hackforla.org email account
 
 ### Forward emails from the project's email account to a person on the team
