@@ -23,7 +23,7 @@ If it is not setup this way, please do the following
     - Choose the Setting Gear ![image](https://user-images.githubusercontent.com/37763229/206314335-af586372-13d9-4f72-96e5-f21fd9bb752b.png)
     - Choose `See all settings` button
     - Choose `Forwarding and POP/IMAP` menu item
-- Select 'Add a forwarding address' button
+- Select `Add a forwarding address` button
 - paste in resource 3.0
 - Select `Next` button
 - Select `Proceed` button
