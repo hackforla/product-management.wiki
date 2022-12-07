@@ -1,4 +1,7 @@
 ## Forwarding project account's Gmail
+It's important to forward your project's email accounts correctly so that you don't miss any messages coming in for your project
+
+### Who should get forwarded the emails?
 * The organization gets a copy of all mail
 * The PMs get a copy of all mail
 * Any leads who need copies of mail can be added
@@ -16,7 +19,7 @@ If it is not setup this way, please follow the instructions on [Forward-all-Inco
 ### Forward emails from the project's email account to a person on the team
 - How to add someone to the email account for the project
   - Log in project email address (use 1password)
-  - Go to settings (its the gear icon)
+  - Go to settings (it's the gear icon)
   - Go to See all settings
   - Go to Forwarding POP/IMAP: https://mail.google.com/mail/u/0/#settings/fwdandpop
   - Choose "Add a forwarding address" button
