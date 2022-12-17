@@ -52,3 +52,6 @@ Date:
 #### Icebox issue
 - [ ] [Icebox Issues w no dependency]()
 ```
+
+### Recording of Bonnie showing how to do weekly label check
+- [Tables project 2022-05-20](https://drive.google.com/drive/folders/136A6dfnyBv6XSGuNa0WNyd26iW9IwJC4)
