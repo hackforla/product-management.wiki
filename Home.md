@@ -65,7 +65,7 @@ Guides coming soon for
 1. [Icon and Emoji Legend](https://github.com/hackforla/product-management/wiki/Icon-and-Emoji-Legend)
 1. [SCORE example](score)
 1. [Agile Ceremonies](https://github.com/hackforla/product-management/wiki/Agile-Ceremonies)
-1. [Handy Google Sheet formulas]9https://github.com/hackforla/product-management/wiki/Google-Sheet:-Handy-formulas)
+1. [Handy Google Sheet formulas](https://github.com/hackforla/product-management/wiki/Google-Sheet:-Handy-formulas)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
