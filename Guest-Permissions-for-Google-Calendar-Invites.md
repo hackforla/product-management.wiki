@@ -2,9 +2,9 @@
 
 ## Options
 Currently, there are 3 options for Guest Permissions: 
-* Modify event - Change all event details, including removing guests
-* Invite others - Invite others
-* See guest list - View guest list, email guests from invite
+- [ ] Modify event - Change all event details, including removing guests
+- [ ] Invite others - Invite others
+- [ ] See guest list - View guest list, email guests from invite
 
 ## Recommendations
 The last 2 are selected by default when setting up an invite. However, for Hack for LA team member invites, it is recommended that you select Modify Event as well. 
