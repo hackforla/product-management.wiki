@@ -1,0 +1,1 @@
+# Guest Permissions for Google Calendar Invites
