@@ -20,5 +20,6 @@ The last 2 are selected by default when setting up an invite. However, for Hack 
   - The ability to delete specific events (e.g., when they fall on a holiday, etc.)
 
 ## Reasons not to check Modify Event
+Every recommendation or rule has its exceptions
 - If the event is public (which does not usually apply to teams)
 - If your team is likely to make inappropriate changes to the meeting invite, even accidentally (like deleting it for everyone)
