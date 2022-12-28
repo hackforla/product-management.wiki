@@ -19,4 +19,6 @@ The last 2 are selected by default when setting up an invite. However, for Hack 
   - The ability to change the calendar to add items to it (links, etc.) 
   - The ability to delete specific events (e.g., when they fall on a holiday, etc.)
 
-This allows the PMs some flexibility. There are pros and cons of doing so and you should weigh your project's team dynamics before making the choice.
+## Reasons not to check Modify Event
+- If the event is public (which does not usually apply to teams)
+- If your team is likely to make inappropriate changes to the meeting invite, even accidentally (like deleting it for everyone)
