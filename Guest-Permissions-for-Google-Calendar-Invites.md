@@ -11,7 +11,7 @@ _(The last 2 are selected by default when setting up an invite)_
 * See guest list - View guest list, email guests from invite
 
 
-For Hack for LA team member invites, it is recommended that you select Modify Event as well. The benefit of this is that it allows a team member to delete themselves from the invite if they:
+For Hack for LA team member invites, it is recommended that you select Modify Event as well. Among other benefits, this allows a team member to delete themselves from the invite if they:
 - no longer need to attend a specific meeting
 - they leave the team without proper offboarding
 
