@@ -15,7 +15,8 @@ The last 2 are selected by default when setting up an invite. However, for Hack 
   - they leave the team without proper offboarding
 
 ### Benefits for PMs and other leads
-- The ability to change the calendar to add items to it (links, etc.) without having to log into the email account for the project.
-- The ability to delete specific events (e.g., when they fall on a holiday, etc.)
+- Not having to log into the email address for the calendar to modify it
+  - The ability to change the calendar to add items to it (links, etc.) 
+  - The ability to delete specific events (e.g., when they fall on a holiday, etc.)
 
 This allows the PMs some flexibility. There are pros and cons of doing so and you should weigh your project's team dynamics before making the choice.
