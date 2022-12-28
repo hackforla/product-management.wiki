@@ -1,6 +1,6 @@
 # Guest Permissions for Google Calendar Invites
 
-### Options
+## Options
 Currently, there are 3 options for Guest Permissions: 
 * Modify event - Change all event details, including removing guests
 * Invite others - Invite others
