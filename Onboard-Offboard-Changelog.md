@@ -1,5 +1,17 @@
 Onboard Offboard Changelog
 
+2023-01-05
+### Added
+```
+### Onboard
+- [Add Facebook Admin](https://github.com/hackforla/product-management/wiki/Add-Facebook-Admin)
+```
+
+```
+### Offboard
+- Remove Facebook admin, see [Add Facebook Admin](https://github.com/hackforla/product-management/wiki/Add-Facebook-Admin)
+```
+
 2022-03-16
 ### Added 
 ```
