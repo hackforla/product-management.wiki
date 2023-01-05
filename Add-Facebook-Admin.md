@@ -1,5 +1,4 @@
 # Facebook Admin
-- [ ] Go to page for your project
 - [ ] Tap in the top right of Facebook.
 - [ ] Tap Pages.
 - [ ] Go to your Page and tap More.
