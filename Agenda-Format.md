@@ -13,7 +13,7 @@ A Standardized format for Team meeting agendas across the entire Hack for LA org
 - To make it easy for teams and org leadership to add items to each other's agendas
 
 ## Alternatives or things to know?
-- All [template guides](https://github.com/hackforla/.github/tree/main/.github/ISSUE_TEMPLATE) can be found here in our [template repo](https://github.com/hackforla/.github)
+- All [template guides](https://github.com/hackforla/.github-hackforla-base-repo-template/tree/main/.github/ISSUE_TEMPLATE) can be found here in our [template repo](https://github.com/hackforla/.github)
 - Some repos use the issue templates direct from the default repo
 - Some repos have their own templates, which can be seen by going to your repo  and looking for a folder called ISSUE_TEMPLATE
 
@@ -40,7 +40,7 @@ Create a new issue from the Agenda Template
 ```
 [Initials of Team]: [Who attends] Agenda and Meeting Minutes
 ```
-- Copy the content after the dashed part at the top (from ```### Overview``` onward) from the [.github repo create agenda issue template file](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/create-agenda.md)
+- Copy the content after the dashed part at the top (from ```### Overview``` onward) from the [.github repo create agenda issue template file](https://raw.githubusercontent.com/hackforla/.github-hackforla-base-repo-template/main/.github/ISSUE_TEMPLATE/create-agenda.md)
 - Paste the content in your new issue
 
 ### Customize the content with your links
