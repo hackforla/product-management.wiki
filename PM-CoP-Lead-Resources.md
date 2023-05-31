@@ -1,4 +1,4 @@
-## OPEN LEAD ROLES
+## COMMUNITY OPEN ROLES
 
 ### Community Lead
 The Hack for LA Product/Project Management Community of Practice is in need of a Community Lead.  We currently do no have any leads running the community so we need someone (ideally a small team, actually) who can roll up their sleeves and create a space that supports and energizes the Product and Project Managers who make sure the Hack for LA projects are a success.
