@@ -92,3 +92,9 @@
 ```
 </details>
 
+<details><summary><img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=20px> = LinkedIn</summary>
+
+```
+<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=20px>
+```
+</details>
