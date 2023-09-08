@@ -43,7 +43,6 @@ Date:
    - [ ] features, ending at
    - [ ] milestone, ending at
    - [ ] Issues not on the project board
-
 #### Icebox issue
 - [ ] [Icebox Issues w no dependency]()
 ```
