@@ -42,6 +42,10 @@ Date:
    - [ ] size, ending at
    - [ ] features, ending at
    - [ ] milestone, ending at
+   - [ ] Issues not on the project board
+
+#### Icebox issue
+- [ ] [Icebox Issues w no dependency]()
 ```
    - [ ] perform audit, adding your numbers to your audit report comment
       - [ ] [Role]()
@@ -49,9 +53,6 @@ Date:
       - [ ] [feature]()
       - [ ] [milestone](https://github.com/hackforla/[replace with your projects repo name]/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone)
 
-#### Icebox issue
-- [ ] [Icebox Issues w no dependency]()
-```
 
 ### Recording of Bonnie showing how to do weekly label check
 - [Tables project 2022-05-20](https://drive.google.com/drive/folders/136A6dfnyBv6XSGuNa0WNyd26iW9IwJC4)
