@@ -25,7 +25,7 @@ We need different templates for each type of member of team so that we can easil
 
 ### Product
 - Title of issue: ```Onboard & Offboard: Product```
-- [Preview Onboard & Offboard: Product template](https://github.com/hackforla/.github/issues/new?assignees=&labels=&template=onboard---offboard--product.md&title=Onboard+%26+Offboard%3A+Product)
+- [Preview Onboard & Offboard: Product template](https://github.com/hackforla/.github-hackforla-base-repo-template/issues/new?assignees=&labels=&template=onboard---offboard--product.md&title=Onboard+%26+Offboard%3A+Product)
 - [Copy Onboard & Offboard: Product template](https://raw.githubusercontent.com/hackforla/.github/main/.github/ISSUE_TEMPLATE/onboard---offboard--product.md)
 - Examples from projects that are using the process
   - [Open Community Survey](https://github.com/hackforla/open-community-survey/issues/92)
