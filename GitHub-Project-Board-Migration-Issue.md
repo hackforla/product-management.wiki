@@ -1,6 +1,6 @@
 GitHub Project Board Migration Issue
 
-Template issue to use for cleaning up the project board
+Template issue to use for cleaning up the project board cards
 
 `````
 ### Overview
