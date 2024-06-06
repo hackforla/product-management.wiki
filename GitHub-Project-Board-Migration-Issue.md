@@ -23,3 +23,6 @@ We need to prepare the Project Boards for the forced migration that GitHub is do
 ### Resources/Instructions
 Project board URL:
 `````
+
+Examples of projects that used the template
+- https://github.com/hackforla/HomeUniteUs/issues/705
