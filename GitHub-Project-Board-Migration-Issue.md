@@ -2,6 +2,12 @@ GitHub Project Board Migration Issue
 
 Template issue to use for cleaning up the project board cards
 
+### Title
+```
+Prep project boards for Migration
+```
+
+### Body
 `````
 ### Overview
 We need to prepare the Project Boards for the forced migration that GitHub is doing in August, so that it is already working well for the team by then.
