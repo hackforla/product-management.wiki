@@ -15,7 +15,7 @@ We need to prepare the Project Boards for the forced migration that GitHub is do
 ### Action Items
 - [ ]  copy this template to a comment below
    ````
-   ### Text from project board card
+   ### Text from project board card, [Add name of column here]
    ```
    [INSERT MARKDOWN HERE]
    ```
