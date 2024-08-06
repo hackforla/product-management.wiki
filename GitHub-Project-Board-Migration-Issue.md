@@ -13,21 +13,27 @@ Prep project boards for Migration
 We need to prepare the Project Boards for the forced migration that GitHub is doing in August, so that it is already working well for the team by then.
 
 ### Action Items
+(Repeat for each card)
 - [ ]  copy this template to a comment below
    ````
-   ### Text from project board card, [Add name of column here]
+   ### Text from project board card, [Add name of board here]*[Add name of column here]
    ```
-   [INSERT MARKDOWN HERE]
+   [PASTE CARD CONTENT HERE]
    ```
    - [ ] Determine where this item goes on the wiki (page and section)
    - [ ] copy item to wiki
    - [ ] hide this comment when completed.
    ````
-- [ ] copy markdown from a card in the "Start Here" column of the Project Board into your new comment where it says `[INSERT MARKDOWN HERE]
-- [ ] delete card from project board.
+- [ ] copy the content of the card (by clicking the 3 dots and selecting Edit Note, and then CRTL+C) and paste it into your new comment where it says `[PASTE CARD CONTENT HERE]
+- [ ] delete card from project board
+- [ ] add project board URL(s) in resource below
 
 ### Resources/Instructions
-Project board URL:
+Project board URL(s):
+- 
+- 
+
+*for multiple boards
 `````
 
 Examples of projects that used the template
