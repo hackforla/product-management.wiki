@@ -33,9 +33,12 @@ Repeat first 3 steps for each card
 
 ### Resources/Instructions
 Classic Project board URL(s):
+
 - 
 -  
+
 New Project board URL(s):
+
 -
 - 
 `````
