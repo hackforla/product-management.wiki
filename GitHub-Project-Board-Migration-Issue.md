@@ -32,10 +32,12 @@ Repeat first 3 steps for each card
 - [ ] move issue to Prioritized Backlog
 
 ### Resources/Instructions
-Project board URL(s):
+Classic Project board URL(s):
 - 
+-  
+New Project board URL(s):
+-
 - 
-
 `````
 
 Examples of projects that used the template
