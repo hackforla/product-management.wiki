@@ -16,7 +16,7 @@ We need to prepare the Project Boards for the forced migration that GitHub is do
 Repeat first 3 steps for each card
 - [ ]  copy this template to a comment below
    ````
-   ### Text from project board card, [Add name of board here]*[Add name of column here]
+   ### Text from project board card, [Add name of board here], [Add name of column here]
    ```
    [PASTE CARD CONTENT HERE]
    ```
@@ -36,7 +36,6 @@ Project board URL(s):
 - 
 - 
 
-*for multiple boards
 `````
 
 Examples of projects that used the template
