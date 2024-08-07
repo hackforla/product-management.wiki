@@ -13,7 +13,7 @@ Prep project boards for Migration
 We need to prepare the Project Boards for the forced migration that GitHub is doing in August, so that it is already working well for the team by then.
 
 ### Action Items
-(Repeat for each card)
+Repeat first 3 steps for each card
 - [ ]  copy this template to a comment below
    ````
    ### Text from project board card, [Add name of board here]*[Add name of column here]
@@ -26,7 +26,10 @@ We need to prepare the Project Boards for the forced migration that GitHub is do
    ````
 - [ ] copy the content of the card (by clicking the 3 dots and selecting Edit Note, and then CRTL+C) and paste it into your new comment where it says `[PASTE CARD CONTENT HERE]
 - [ ] delete card from project board
-- [ ] add project board URL(s) in resource below
+- [ ] add project board URL(s) in resources below
+- [ ] add the `project board migration` label to this issue
+- [ ] add issue to project board
+- [ ] move issue to Prioritized Backlog
 
 ### Resources/Instructions
 Project board URL(s):
