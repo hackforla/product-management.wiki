@@ -2,8 +2,9 @@ This guide is a working document and anyone may contribute to it by [submitting 
 
 ## Contents
 
-1. [Getting Started](#started)
-1. [Project Assignment](#assignment)
+1. [Getting Started](#started) - needs a review and edit
+1. [Project Assignment](#assignment)  - needs a review and edit
+1. Team Tasks
 1. [Tools](#tools)
 1. [Product Documentation](#product)
 1. [Good Meeting Practices](#meetings)
