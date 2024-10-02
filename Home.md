@@ -44,7 +44,7 @@ pulls in issues from task specific admin repos (e.g., admin-calendaring, admin-a
   - [Marketing tab](https://github.com/orgs/hackforla/projects/7/views/9)
   - [Accomplishments tab](https://github.com/orgs/hackforla/projects/7/views/10)
   - [Program Area Epics tab](https://github.com/orgs/hackforla/projects/7/views/11)
-<details><summary>View Program Area Epics Tab by Program Area</summary>
+<details><summary>View Team Task Board, Program Area Epics Tab by Program Area</summary>
 
 - [all](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+all%22)
  - [Citizen Engagement](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Citizen+Engagement%22)
@@ -58,7 +58,7 @@ pulls in issues from task specific admin repos (e.g., admin-calendaring, admin-a
 </details> 
 
 
-<details><summary>View Team All tab by Project</summary>
+<details><summary>View Team Task Board, All tab by Project</summary>
 
 * CoP: [Admin](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+Admin%22+)
 * CoP: [All](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+All%22)
