@@ -36,6 +36,7 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 ## Project Team Tasks
 
 <details><summary>Team Task List by Project</summary>
+
 CoP: [Admin](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+Admin%22+)
 CoP: [All](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+All%22)
 CoP: All: [Book Club](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+All%3A+Book+Club%22)
