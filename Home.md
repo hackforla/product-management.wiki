@@ -37,7 +37,7 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 The project board" [HfLA: Project Team Tasks](https://github.com/orgs/hackforla/projects/7/views/12)
 pulls in issues from task specific admin repos (e.g., admin-calendaring, admin-accomplishments, etc.).  The issues on this project board are part of organization wide initiatives for all projects and CoPs.  The issues for a specific project should also be on the project repos project board. 
 
-<details><summary>Team Task List by Project</summary>
+<details><summary>View Team Task List by Project</summary>
 
 * CoP: [Admin](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+Admin%22+)
 * CoP: [All](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+All%22)
