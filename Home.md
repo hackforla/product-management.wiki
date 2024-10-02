@@ -37,8 +37,28 @@ Your first task when you are assigned a project is to grab an issue from the [pr
 ## Project Team Tasks
 The project board" [HfLA: Project Team Tasks](https://github.com/orgs/hackforla/projects/7/views/12)
 pulls in issues from task specific admin repos (e.g., admin-calendaring, admin-accomplishments, etc.).  The issues on this project board are part of organization wide initiatives for all projects and CoPs.  The issues for a specific project should also be on the project repos project board. 
+- [HfLA: Project Team Tasks](https://github.com/orgs/hackforla/projects/7)
+  - [All issues tab](https://github.com/orgs/hackforla/projects/7)
+  - [Google Drive Migration tab](https://github.com/orgs/hackforla/projects/7/views/5)
+  - [Calendaring tab](https://github.com/orgs/hackforla/projects/7/views/7)
+  - [Marketing tab](https://github.com/orgs/hackforla/projects/7/views/9)
+  - [Accomplishments tab](https://github.com/orgs/hackforla/projects/7/views/10)
+  - [Program Area Epics tab](https://github.com/orgs/hackforla/projects/7/views/11)
+<details><summary>View Program Area Epics Tab by Program Area</summary>
 
-<details><summary>View Team Task Project Board by Project</summary>
+- [all](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+all%22)
+ - [Citizen Engagement](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Citizen+Engagement%22)
+- [Civic Tech Infrastructure](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Civic+Tech+Infrastructure%22)
+    - [Diversity Equity and Inclusion](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Diversity+Equity+and+Inclusion%22)
+- [Environment](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Environment%22)  
+- [Justice](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Justice%22)
+- [Social Safety Net](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Social+Safety+Net%22)
+- [Voting and Representation](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Voting+and+Representation%22)
+- [Workforce Development](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Workforce+Development%22)
+</details> 
+
+
+<details><summary>View Team All tab by Project</summary>
 
 * CoP: [Admin](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+Admin%22+)
 * CoP: [All](https://github.com/orgs/hackforla/projects/7/views/12?filterQuery=label%3A%22project+todo%22+label%3A%22CoP%3A+All%22)
