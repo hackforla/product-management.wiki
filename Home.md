@@ -34,6 +34,8 @@ Once you have contributed to the Product Management repository and are ready to 
 Your first task when you are assigned a project is to grab an issue from the [prioritized backlog](https://github.com/hackforla/product-managment/projects/2#column-10573805) on the [Templates and Guides board](https://github.com/hackforla/product-managment/projects/2) and find that asset on your project, document how it was created and how your team is using it.  If there are no issues on the prioritized backlog, then bring that up at the next Product Manager meeting. If a template does not already exist, add a card to the [icebox](https://github.com/hackforla/product-managment/projects/2#column-10573804) so that it can be created.
 
 ## Project Team Tasks
+We have a GitHub project board called [HfLA: Project Team Tasks](https://github.com/orgs/hackforla/projects/7/views/12)
+This board pulls in issues from task specific admin repos (e.g., admin-calendaring, admin-accomplishments, etc.).  The issues this project board are part of organization wide initiatives for all projects and CoPs.  The issues for a specific project should also be on the project repos project board. 
 
 <details><summary>Team Task List by Project</summary>
 
