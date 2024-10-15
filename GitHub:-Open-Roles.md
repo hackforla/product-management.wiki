@@ -7,6 +7,6 @@
 ### Meetup/Org Onboarding
 
 ### External communities we can recruit from
-If you know some places where we should post these opportunities, view the existing communities we know about then submit new channels.
-- [existing Product channels we know about](https://docs.google.com/spreadsheets/d/1WFiWycdt_i3Oi11YFld5k-IBMpnOmJmdmOaZvLIvBsk/preview) | [submit Product channels](https://docs.google.com/forms/d/e/1FAIpQLSdrbFBLoKNOmMwXNERxWOTvUL-DwZLCAimc7zurtCZaGnRhfw/viewform) 
+If you know some places where we should post these opportunities, view the existing channels we know about, then submit new channels.
+- [Product/Project Management Recruitment Channel](https://docs.google.com/spreadsheets/d/1WFiWycdt_i3Oi11YFld5k-IBMpnOmJmdmOaZvLIvBsk/preview) | [submit Product/Product channels](https://docs.google.com/forms/d/e/1FAIpQLSdrbFBLoKNOmMwXNERxWOTvUL-DwZLCAimc7zurtCZaGnRhfw/viewform) 
 - 
