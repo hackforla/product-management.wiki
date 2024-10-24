@@ -185,7 +185,7 @@ Guides coming soon for
 
 <a name="professional development"></a>
 ## Professional Development
-1. Update your Product Management Experience Profile [stored here](https://github.com/hackforla/product-management/projects/10)
+1. Update your Product Management Experience Profile [stored here](https://github.com/orgs/hackforla/projects/85/views/2)
 1. [PM Interview Guide Link](https://docs.google.com/document/d/1GvEAtmFYpG1be2tcBADrlTCy4TTzNd0qGeit2voaOc4/edit)
 
 <a name="meetings"></a>
