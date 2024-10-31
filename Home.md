@@ -22,7 +22,7 @@ The steps for onboarding are as follows:
 1. Get an invitation to the [Product Management repository](https://github.com/hackforla/product-management) by filing up the team roster. If you have not done so, refer to the [ReadMe](https://github.com/hackforla/product-management/blob/master/README.md) and follow the instructions.
 1. Create your Product Manager Experience Profile card by creating an issue using [this template](https://github.com/hackforla/product-management/issues/new?assignees=&labels=feature%3A+experience+profile&template=product-manager-experience-profile.md&title=Experience+Profile%3A+%5BYour+Name%5D).
 1. Attend project meetings as an observer to shadow a product manager. You can find a list of all projects [here](https://www.hackforla.org/#projects). To shadow a project, join the Slack channel for that project and attend their weekly meetings.
-1. Attend the weekly Product Manager community of practice meeting on Wednesdays at 6 pm PST and/or Fridays at 10 am PST via [Zoom](https://codeforamerica.zoom.us/j/96248577830?pwd=Zm1rTUJHYTYwK3U3dk1IaWR4bUVBdz09)
+1. Attend the weekly Product Manager community of practice meeting on Fridays at 12 pm PST. The Zoom link is in your calendar invite. If you do not have an invite, please message in the [#product-management](https://app.slack.com/client/T04502KQX/C010LNXH2JY) Slack channel.
 1. You will be assigned an issue during the Product Manager meeting. Do the homework as it is part of the learning process before you get your project assignment.
 1. When you are ready for your project assignment, you can take a look at the open roles available on [this board](https://github.com/orgs/hackforla/projects/67/views/5).
 
