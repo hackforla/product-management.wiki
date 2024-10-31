@@ -213,9 +213,10 @@ As the product manager, you are expected to run the project meetings efficiently
 <a name="recruiting"></a>
 ## Recruiting New Members
 When there are roles you need to fill in a project, here are the available paths:
-1. Post the role you require on the Open Roles board of its respective [Community of Practice](https://github.com/hackforla/communities-of-practice).
-1. Watch the [#new-joiner-orientation](https://hackforla.slack.com/archives/C04S7PNCU) channel on Slack for new volunteers and invite them to your team after they have attended an onboarding.
-1. Update your project "Looking for" on the Hack for LA website by [opening an issue](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature+-+Project+Info+and+Page&template=project-profile-card-review-and-update.md&title=Update+Project+Profile%3A+%5BProject+Name%5D) on their repository.
+1. Create an open role issue
+1. Add the issue to the [HfLA: Open Roles](https://github.com/orgs/hackforla/projects/67) project board 
+1. Post in the Slack channel for the related Community of Practice
+
 
 <a name="steppingup"></a>
 ## Stepping Up For The Organization
