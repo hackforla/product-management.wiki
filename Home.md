@@ -144,7 +144,7 @@ pulls in issues from task specific admin repos (e.g., admin-calendaring, admin-a
 1. [Slack](https://github.com/hackforla/product-management/issues/50)
 1. ~1Password~ - Guide coming soon
 1. ~Figma~ - Guide coming soon
-1. [Miro](https://github.com/hackforla/product-management/projects/2)
+1. Miro
 1. Timer (shared by creating your own url): https://cuckoo.team/
 
 <a name="product"></a>
