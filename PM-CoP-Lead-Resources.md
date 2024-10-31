@@ -27,4 +27,4 @@ Time commitment: 5-6 hours a week
 * 1 50-minute HfLA CoP leads meeting a month
 * 3-4 hours of task work
 
-Please reach out to [aj price](https://hackforla.slack.com/team/U02UZ5BK8UB) on Slack if you are interested.
+If you are interested, please come to the Friday meeting and let Bonnie know.
