@@ -153,7 +153,7 @@ Guides coming soon for
 1. [Agenda Format](Agenda-Format)
 1. [Onboard / offboard issue](Onboard-Offboard)
 1. [Please update/removal](Issue-Updates-Member-Removal)
-1. [Preparing for team meetings: tasks for PMs](Preparing-for-team-meetings:-tasks-for-PMs)
+1. [Preparing for team meetings: tasks for PMs](https://github.com/hackforla/product-management/wiki/Preparing-for-team-meetings:-tasks-for-PMs)
 1. [Weekly Label Check](Weekly-Label-Check)
 1. [Issue Formatting](Issue-Formatting)
 1. [Branding Exercise](Branding-Exercise)
