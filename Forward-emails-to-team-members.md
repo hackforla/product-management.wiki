@@ -28,16 +28,23 @@ If it is not setup this way, please follow the instructions on [Forward-all-Inco
   - Go to Forwarding POP/IMAP: https://mail.google.com/mail/u/0/#settings/fwdandpop
   - Choose "Add a forwarding address" button
   - Add the person's personal email address (one by one for multiple team members)
+     - You will then be asked to verify that you have access to the project's email account.
+        - If it provides any other method besides asking you to submit a code, choose the link `Another Method (or it might say `Another Way`).  
+          - Select a one time password or Google Authenticator
+        - Copy he one-time password code in the 1Password browser window
+        - Paste that code into the verification code box in the Google browser window
   - Have person accept invitation in their personal email
   - after all the people you want to add have confirmed that they have accepted, reload Gmail
-  - Go to settings (its the gear icon)
+  - Go to settings (it's the gear icon)
   - Go to See all settings
   - Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
-  - Choose "Create filter"
-  - In the "To" field add the name of the project's email account you are in
+  - Choose "Create a New Filter"
+  - In the "To" field, add the name of the project's email account you are in
   - Choose Create Filter
-  - Choose Forward it to: Choose an address and select their personal email address from the drop down
+  - Choose Forward it to: Choose an address and select their personal email address from the drop-down
   - Choose Create Filter (create a new filter for each team member)
+  - You will again be asked to verify that you have access to the project's email account using Google Authenticator. As before, go to the 1Password browser window and copy the project email account's current one-time password code 
+  - Paste that code into the verification code box in the Google browser window to complete the process
 
 ### Remove team members from forwarding
 - Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
