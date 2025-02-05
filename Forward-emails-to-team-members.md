@@ -49,3 +49,7 @@ If it is not setup this way, please follow the instructions on [Forward-all-Inco
 ### Remove team members from forwarding
 - Go to Filters and Blocked Addresses: https://mail.google.com/mail/u/0/#settings/filters
 - Choose the delete option next to each email filter for the person you want to remove 
+
+
+---
+This will be turned into a Guide in the future.  See issue: https://github.com/hackforla/knowledgebase-content/issues/116
