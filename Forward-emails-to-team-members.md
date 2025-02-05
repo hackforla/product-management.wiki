@@ -18,8 +18,11 @@ If it is not setup this way, please follow the instructions on [Forward-all-Inco
 
 ### Forward emails from the project's email account to a person on the team
 - How to add someone to the email account for the project
-  - Log in project email address (use 1password)
+  - Go to [1Password.com](https://1Password.com) and sign in
     - If you don't know how to use 1Password to login, use this help file: [Guide: Log into a Google Account with 2-Step Verification Using 1Password](https://docs.google.com/document/d/1hL3gYqoV6EWl4bUa2VYLgq0N__CjTvSw4Da2M4x2Hxk/edit)
+  - Go to the 1Password vault for the project you're working on and click on the project's Gmail account. Keep this browser window open
+  - Open a new browser window (and if you're not using Chrome, go to [Google.com](https://google.com))
+     - Click on the link to 'Gmail' at the upper right-hand corner
   - Go to settings (it's the gear icon)
   - Go to See all settings
   - Go to Forwarding POP/IMAP: https://mail.google.com/mail/u/0/#settings/fwdandpop
