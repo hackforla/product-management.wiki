@@ -12,7 +12,7 @@ This is a list of preparatory tasks for PMs to carry out ahead of team meetings.
 - [ ] Review the issues with the following labels on the whole project board and either address them now or add to this agenda to discuss.
    - [ ] `Ready for Product` [INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for product"`]
    - [ ] `Ready for Prioritization`[INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for prioritization"`]
-- [ ] Check for new issues in the Questions/Review column. Add a link to the relevant comment in each new issue in this column to the the agenda below.
+- [ ] Check for new issues in the Questions/Review column. Add a link to the question-asking comment from each new issue to the the agenda below
 
 ```
 
