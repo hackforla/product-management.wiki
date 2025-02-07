@@ -3,7 +3,7 @@ This is a list of preparatory tasks for PMs to carry out ahead of team meetings.
 ```
 ## Preparation for Meeting: PMs
 - [ ] #[INSERT UPDATE TEAM ROSTER AND ISSUE ASSIGNMENT ISSUE NUMBER] and offboard if needed
-- [ ] #[INSERT LABEL AND MILESTONE CHECK ISSUE NUMBER]  
+- [ ] #[INSERT WEEKLY LABEL CHECK ISSUE NUMBER]  
 - [ ] #[INSERT ICEBOX REVIEW ISSUE NUMBER]
 - [ ] Make sure that all issues in the New Issue Review/Approval column either have: 
     - [ ] A `ready for...` label [INSERT URL FOR PROJECT BOARD FILTERED FOR `status:"New Issue..."` column AND `-label:"ready for..."`for each 'ready for' label]. If this link contains any issues, they need to be given the appropriate "ready for..." label or...
