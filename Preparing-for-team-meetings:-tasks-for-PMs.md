@@ -1,4 +1,4 @@
-This is a list of preparatory tasks for PMs to carry out ahead of team meetings. Copy and paste this template into your project's existing team meeting agenda template, and update with relevant issue numbers and urls.
+This is a list of preparatory tasks for PMs to carry out ahead of team meetings. Copy and paste this template into your project's existing team meeting agenda template, and adapt it to your team needs including relevant issue numbers and urls.
 
 ```
 ## Preparation for Meeting: PMs
@@ -12,6 +12,8 @@ This is a list of preparatory tasks for PMs to carry out ahead of team meetings.
 - [ ] Review the issues with the following labels on the whole project board and either address them now or add to this agenda to discuss.
    - [ ] `Ready for Product` [INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for product"`]
    - [ ] `Ready for Prioritization`[INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for prioritization"`]
+- [ ] Check for new issues in the Questions/Review column. Add a link to the relevant comment in each new issue in this column to the the agenda below.
+
 ```
 
 For example, see https://github.com/hackforla/peopledepot/issues/461
