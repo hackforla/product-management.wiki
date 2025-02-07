@@ -1,4 +1,4 @@
-Copy and paste this list of preparatory tasks for PMs into your project's existing team meeting agenda templates, and then update with relevant issue numbers and urls:
+This is a list of preparatory tasks for PMs to carry out ahead of team meetings. Copy and paste this template into your project's existing team meeting agenda template, and update with relevant issue numbers and urls.
 
 ```
 ## Preparation for Meeting: PMs
@@ -14,4 +14,4 @@ Copy and paste this list of preparatory tasks for PMs into your project's existi
    - [ ] `Ready for Prioritization`[INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for prioritization"`]
 ```
 
-For example, see https://github.com/hackforla/peopledepot/issues/461#issuecomment-2641439870
+For example, see https://github.com/hackforla/peopledepot/issues/461
