@@ -13,3 +13,5 @@ Copy and paste this list of preparatory tasks for PMs into your project's existi
    - [ ] `Ready for Product` [INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for product"`]
    - [ ] `Ready for Prioritization`[INSERT URL FOR PROJECT BOARD FILTERED FOR `label:"ready for prioritization"`]
 ```
+
+For example, see https://github.com/hackforla/peopledepot/issues/461#issuecomment-2641439870
