@@ -1,0 +1,18 @@
+- When you have a question on your issue to do the following
+   - put the issue into the Questions column
+   - and leave a comment with your question
+   - add the appropriate `ready for...` label
+   - examples:
+      - https://github.com/hackforla/internship/issues/619#issuecomment-2625003716
+      - https://github.com/hackforla/internship/issues/580#issuecomment-2625168855
+- When you review an item in the Questions column to do the following
+   - Respond to their comment with a comment of your own that makes it clear what to do
+      - Make sure to @ message whoever the comment is for
+   - If you are done with the question and the person can go back to working on it, 
+      - Remove the `ready for...` label
+      - Move it back to the In Progress column
+   - If you are done with the question, but the person cannot go back to working on it yet, make sure your comment indicates who will be working on it, and what are the next steps.
+   - examples:
+      - https://github.com/hackforla/internship/issues/679#issuecomment-2623365501
+      - https://github.com/hackforla/internship/issues/593#issuecomment-2610622325 (see difference with prior edit)
+      - https://github.com/hackforla/internship/issues/509#issuecomment-2610625841 (we need to figure out how we will check this.  Are there issues we could link to?)
