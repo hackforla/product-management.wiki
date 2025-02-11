@@ -31,7 +31,7 @@ If it is not setup this way, please follow the instructions on [Forward-all-Inco
      - You will then be asked to verify that you have access to the project's email account.
         - If it provides any other method besides asking you to submit a code, choose the link `Another Method (or it might say `Another Way`).  
           - Select a one time password or Google Authenticator
-        - Copy he one-time password code in the 1Password browser window
+        - Copy the one-time password code in the 1Password browser window
         - Paste that code into the verification code box in the Google browser window
   - Have person accept invitation in their personal email
   - after all the people you want to add have confirmed that they have accepted, reload Gmail
