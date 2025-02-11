@@ -26,7 +26,5 @@
            >This is being held until all the peer reviews are done.
          - Revised Comment
            >This is being held by research lead until all the peer reviews are done.
-
            >- Review this comment. https://github.com/hackforla/internship/issues/683#issuecomment-2597431522
-
            >- The checkboxes will all be checked when the peer review is done and theoretically the person will come back here and leave a comment indicated the peer review is completed.
