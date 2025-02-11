@@ -173,6 +173,7 @@ Guides coming soon for
 1. [Agile Ceremonies](https://github.com/hackforla/product-management/wiki/Agile-Ceremonies)
 1. [Handy Google Sheet formulas](https://github.com/hackforla/product-management/wiki/Google-Sheet:-Handy-formulas)
 1. [GitHub Project Board Migration Issue](GitHub-Project-Board-Migration-Issue)
+1. [How to Use the Questions Review Column](https://github.com/hackforla/product-management/wiki/How-to-Use-the-Questions---Review-Column)
 1. One Sheet
 1. Initial Issues
 1. Competitive Analysis
