@@ -15,4 +15,10 @@
    - examples:
       - https://github.com/hackforla/internship/issues/679#issuecomment-2623365501
       - https://github.com/hackforla/internship/issues/593#issuecomment-2610622325 (see difference with prior edit)
+         - Original Comment `This is ready for testing. Please use it on the research plan RP023`
+         - Revised Comment `@pandanista @jinyan0425 This is ready for testing.
+
+Please use the Issue Template for Wiki Pages (what this issue creates) on the research plan RP025
+When the issue for the wiki for RP025 has been created, please link it to a comment below.
+
       - https://github.com/hackforla/internship/issues/509#issuecomment-2610625841 (we need to figure out how we will check this.  Are there issues we could link to?)
