@@ -22,3 +22,11 @@
            >- Please use the Issue Template for Wiki Pages (what this issue creates) on the research plan RP025
            >- When the issue for the wiki for RP025 has been created, please link it to a comment below.
       - https://github.com/hackforla/internship/issues/509#issuecomment-2610625841 (we need to figure out how we will check this.  Are there issues we could link to?)
+         - Original Comment
+           >This is being held until all the peer reviews are done.
+         - Revised Comment
+           >This is being held by research lead until all the peer reviews are done.
+
+           >- Review this comment. https://github.com/hackforla/internship/issues/683#issuecomment-2597431522
+
+           >- The checkboxes will all be checked when the peer review is done and theoretically the person will come back here and leave a comment indicated the peer review is completed.
