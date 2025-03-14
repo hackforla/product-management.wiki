@@ -11,3 +11,8 @@ Google Sheet: GitHub: [Point System Labels](https://docs.google.com/spreadsheets
 | size: 5pt    | Can be done in 19-30 hours              |
 | size: 8pt    | Can be done in 31-48 hours              |
 | size: 13+pt  | Must be broken down into smaller issues |
+
+
+#FEF2C0
+
+![image](https://github.com/user-attachments/assets/fe0881e7-8d76-45c2-ac75-9b1615cbcba5)
