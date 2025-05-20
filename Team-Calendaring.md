@@ -21,6 +21,6 @@ So that new (and prospective) team members get to talk to a live person face to 
 
 ### Tools
 - [Calendly](https://calendly.com/)
-  - Most teams use this when scheduling interviews with outside stakeholders
+  - We used to use this... but now we use Google Calendar.  You can get a demo of how to do this, by attending the PM Cop on Fridays at noon
 - Google Calendar
   - Google Calendar now has [appointment slots](https://support.google.com/a/users/answer/9308875?hl=en)
