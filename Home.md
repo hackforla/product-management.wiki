@@ -184,8 +184,8 @@ Guides coming soon for
 1. Website Requirements Gathering
 1. Story Points
 1. Acceptance Criteria
-1. [User Reasearch wiki](https://us06web.zoom.us/rec/share/TVfJal5ly_deHx1i-CS6KtYEOwkOmqAZPdYSGw2nZH55gkVX2p-7gtG7uI-9eAI3.rmo5DjfFG57pTn-V 
-Passcode: ?xQU.47Y)
+1. [User Reasearch wiki video](https://us06web.zoom.us/rec/share/TVfJal5ly_deHx1i-CS6KtYEOwkOmqAZPdYSGw2nZH55gkVX2p-7gtG7uI-9eAI3.rmo5DjfFG57pTn-V) 
+Passcode: ?xQU.47Y
 
 <a name="professional development"></a>
 ## Professional Development
